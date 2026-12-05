@@ -12,14 +12,6 @@ My current engineering interests extend from dependable edge infrastructure to t
 
 [LinkedIn](https://au.linkedin.com/in/scottjgemmell) · Brisbane, Australia
 
-## Selected achievements
-
-- **Industrial machine vision public launch** — Industrial vision technology for heavy vehicles was publicly launched and covered by independent Australian industry publications. *Founder and technology leadership.* Evidence: [Black Moth unveils vision system for heavy vehicles](https://www.tradetrucks.com.au/black-moth-unveils-vision-system-for-heavy-vehicles/), [Innovative blind spot prevention system assists heavy vehicle operators](https://roadsonline.com.au/innovative-blind-spot-prevention-system-assists-heavy-vehicle-operators/), [Black Moth systems catalogue](https://www.blackmoth.com/systems).
-- **Multi-camera industrial awareness** — The public product catalogue describes cometMX-360 multi-camera awareness using cometMX-180 cameras and cometMX-6R vision servers, with operator interfaces and offboard integration APIs. *Founder and technology leadership.* Evidence: [Black Moth systems catalogue](https://www.blackmoth.com/systems).
-- **Public evidence for resilient video transport** — Patinas publishes a claim-evidence table covering controlled network impairment results, a real CometMX-180A camera bench test and a documented acceptance failure that was corrected and re-verified. *Founder and systems architecture.* Evidence: [Patinas public claim-evidence table](https://rustysockets.io/patinas/claims/), [Patinas evidence summary](https://rustysockets.io/patinas/evidence/), [Patinas public site](https://rustysockets.io/patinas/).
-- **Governed organisational knowledge** — Refactories publicly describes a knowledge-graph platform that connects records, policy, execution and provenance, with an authenticated application and a public platform description. *Architecture and product direction.* Evidence: [Refactories public platform description](https://refactories.io).
-- **Claim-governed engineering assurance** — Every published Patinas figure is paired with a claim ID, a measurement condition and a stated limit. A failed acceptance result remains in the public record and is linked to its correction. *Engineering governance.* Evidence: [Patinas public claim-evidence table](https://rustysockets.io/patinas/claims/), [Patinas evidence summary](https://rustysockets.io/patinas/evidence/).
-
 ## Engineering Systems Atlas
 
 <picture>
@@ -27,7 +19,17 @@ My current engineering interests extend from dependable edge infrastructure to t
   <img src="assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
 </picture>
 
-A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. [Open the full atlas](assets/architecture/desktop.svg) or read the [accessible description](assets/architecture/accessible-description.md).
+A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) or read the [accessible description](assets/architecture/accessible-description.md).
+
+## Selected achievements
+
+- **Industrial machine vision public launch.** Took an Australian industrial vision platform from co-development and field trialling into public launch, multi-camera surround vision and a turnkey electronics manufacturing agreement. *Founder and technology leadership.* [Engineering history](portfolio/industrial-engineering-history.md).
+- **Public evidence for resilient video transport.** Designed and published claim-governed evidence for resilient edge-to-hub video transport, including controlled impairment results, a real-camera bench test and a retained failure record. *Founder and systems architecture.* [Patinas claim table](https://rustysockets.io/patinas/claims/).
+- **Governed organisational knowledge.** Architected a knowledge-graph platform for governed execution, provenance and organisational integration. *Architecture and product direction.* [Refactories platform](https://refactories.io).
+
+## Engineering history
+
+The industrial chronology runs from the 2012 J.J. Richards operational vision engagement through the 2016 public launch, topVIEW surround vision and the SRXGlobal manufacturing agreement to the 2018 and 2022 mining architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md).
 
 ## Current engineering
 
@@ -35,17 +37,21 @@ A conceptual map of the engineering territory, not a claim that the three ecosys
 - **[RustySockets](https://rustysockets.io/patinas/) — Dependable infrastructure.** Released and preview capabilities.
 - **[Refactories](https://refactories.io) — Organisational knowledge and governed execution.** Public platform description; authenticated application.
 
-## Research and writing
-
-Selected writing is catalogued in [publications](portfolio/publications.md), with titles, dates and subject classifications. Individual article permalinks remain pending verification; they are not guessed.
-
 ## Selected demonstrations
 
-- [Engineering portfolio](portfolio/README.md) — case studies across industrial perception, resilient media, enterprise intelligence and engineering assurance.
-- [Engineering Systems Atlas](atlas/README.md) — an accessible interactive map of disciplines, capabilities, maturity and evidence. Hosting is pending GitHub Pages approval.
 - [Patinas public claim table](https://rustysockets.io/patinas/claims/) and [evidence summary](https://rustysockets.io/patinas/evidence/) — inspect the measurement conditions, claim IDs and stated limits.
 - [Refactories platform](https://refactories.io) — inspect the knowledge graph, governed execution and provenance model.
 - [Engineering assurance case study](portfolio/engineering-assurance.md) — see how a failed acceptance result remains part of the public record.
+
+## Research and writing
+
+Selected publications:
+
+- [Agile Worked — Until the Systems Did Not](https://www.linkedin.com/pulse/agile-worked-until-systems-did-scott-gemmell-sp8dc) — Systems engineering and the limits of process.
+- [Humanoids or Purpose-Built Autonomy? The Coming Fork in Enterprise Automation](https://www.linkedin.com/pulse/humanoids-purpose-built-autonomy-coming-fork-scott-gemmell-ldcec) — Designing autonomy around the work it needs to perform.
+- [The Fascinating World of Moth Vision](https://www.linkedin.com/pulse/fascinating-world-moth-vision-how-eyes-help-them-navigate-gemmell) — Biological vision as a source of engineering inspiration.
+
+See the [full publication catalogue](portfolio/publications.md) for the rest.
 
 ## Collaboration
 

@@ -3,8 +3,9 @@ publications:
     title: Agile Worked — Until the Systems Did Not
     date: 2026-01-09
     author: Scott Gemmell
-    canonical_url: null
-    status: permalink_pending
+    canonical_url: https://www.linkedin.com/pulse/agile-worked-until-systems-did-scott-gemmell-sp8dc
+    status: verified
+    verified_at: 2026-12-05
     summary: Systems engineering and the limits of process.
     subjects: [systems-engineering, process, assurance]
     related_work: [engineering-assurance]
@@ -12,8 +13,9 @@ publications:
     title: Humanoids or Purpose-Built Autonomy? The Coming Fork in Enterprise Automation
     date: 2025-10-30
     author: Scott Gemmell
-    canonical_url: null
-    status: permalink_pending
+    canonical_url: https://www.linkedin.com/pulse/humanoids-purpose-built-autonomy-coming-fork-scott-gemmell-ldcec
+    status: verified
+    verified_at: 2026-12-05
     summary: Designing autonomy around the work it needs to perform.
     subjects: [autonomy, enterprise-architecture, agent-governance]
     related_work: [enterprise-intelligence, engineering-assurance]
@@ -21,8 +23,9 @@ publications:
     title: The Fascinating World of Moth Vision
     date: 2023-04-13
     author: Scott Gemmell
-    canonical_url: null
-    status: permalink_pending
+    canonical_url: https://www.linkedin.com/pulse/fascinating-world-moth-vision-how-eyes-help-them-navigate-gemmell
+    status: verified
+    verified_at: 2026-12-05
     summary: Biological vision as a source of engineering inspiration.
     subjects: [perception, machine-vision]
     related_work: [industrial-vision]
@@ -30,8 +33,9 @@ publications:
     title: From Autonomous Vehicles to Road Maintenance
     date: 2023-02-18
     author: Scott Gemmell
-    canonical_url: null
-    status: permalink_pending
+    canonical_url: https://www.linkedin.com/pulse/from-autonomous-vehicles-road-maintenance-how-edge-cloud-gemmell
+    status: verified
+    verified_at: 2026-12-05
     summary: Applying edge and cloud intelligence to public infrastructure.
     subjects: [industrial-ai, edge-computing, infrastructure]
     related_work: [industrial-vision, fleet-intelligence]
@@ -39,8 +43,9 @@ publications:
     title: Unlocking the potential of AI smart cameras
     date: 2023-02-17
     author: Scott Gemmell
-    canonical_url: null
-    status: permalink_pending
+    canonical_url: https://www.linkedin.com/pulse/unlocking-potential-ai-smart-cameras-improved-safety-mobile-gemmell
+    status: verified
+    verified_at: 2026-12-05
     summary: The engineering and commercial potential of intelligent cameras.
     subjects: [machine-vision, edge-ai, embedded-systems]
     related_work: [industrial-vision, embedded-engineering]

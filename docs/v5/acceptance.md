@@ -1,5 +1,7 @@
 # V5 acceptance self-assessment
 
+> Superseded for current status by [`docs/v6/acceptance.md`](../v6/acceptance.md). This file records the V5-era assessment for traceability.
+
 This is the implementing agent's self-assessment, not an independent 10/10 assessment. The V5 specification explicitly requires independent visual inspection, accessibility review and usability feedback, which have not been performed.
 
 ## Implemented

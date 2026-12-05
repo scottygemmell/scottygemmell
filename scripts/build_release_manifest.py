@@ -1,16 +1,33 @@
 #!/usr/bin/env python3
-"""Write a release manifest for the V5 professional presence."""
+"""Run the V6 validation suite and write a manifest backed by execution results."""
 from __future__ import annotations
 
 import hashlib
 import json
+import os
+import platform
 import subprocess
+import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+import yaml
+
+ROOT = Path(os.environ.get("PROFILE_ROOT", Path(__file__).resolve().parents[1]))
 SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv"}
 BASELINE = "0b02e2dd9df98056d63d64208585ef0222ad7d33"
+COMMANDS = [
+    ("README reproducibility", [sys.executable, "scripts/build_readme.py", "--check"]),
+    ("Asset reproducibility", [sys.executable, "scripts/build_assets.py", "--check"]),
+    ("Atlas reproducibility", [sys.executable, "scripts/build_atlas.py", "--check"]),
+    ("Registry and containment", [sys.executable, "scripts/validate_registry.py"]),
+    ("Secret scan", [sys.executable, "scripts/check_secrets.py"]),
+]
+
+
+def digest(value: str) -> str:
+    return hashlib.sha256(value.encode("utf-8")).hexdigest()
 
 
 def git(*args: str) -> str | None:
@@ -22,6 +39,27 @@ def git(*args: str) -> str | None:
 
 
 def main() -> None:
+    results = []
+    passed = True
+    for label, command in COMMANDS:
+        started = time.monotonic()
+        result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, check=False)
+        duration_ms = int((time.monotonic() - started) * 1000)
+        ok = result.returncode == 0
+        passed = passed and ok
+        results.append({
+            "label": label,
+            "command": " ".join(command),
+            "exit_code": result.returncode,
+            "status": "passed" if ok else "failed",
+            "duration_ms": duration_ms,
+            "stdout_sha256": digest(result.stdout),
+            "stderr_sha256": digest(result.stderr),
+            "stdout_tail": result.stdout[-1200:],
+            "stderr_tail": result.stderr[-1200:],
+        })
+        print(f"{'PASS' if ok else 'FAIL'}: {label}")
+
     files = {}
     for path in sorted(ROOT.rglob("*")):
         if not path.is_file() or any(part in SKIP_DIRS for part in path.parts):
@@ -29,28 +67,34 @@ def main() -> None:
         if path.name == "release-manifest.json":
             continue
         files[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
+
+    try:
+        pyyaml_version = yaml.__version__
+    except AttributeError:
+        pyyaml_version = "unknown"
+
     manifest = {
-        "release": "v5-professional-presence",
+        "manifest_version": 2,
+        "release": "v6-professional-presence",
         "baseline_commit": BASELINE,
         "content_commit": git("rev-parse", "HEAD"),
         "branch": git("rev-parse", "--abbrev-ref", "HEAD"),
         "generated_at": datetime.now(timezone.utc).isoformat(),
+        "ci_run_id": os.environ.get("GITHUB_RUN_ID"),
+        "environment": {
+            "python": platform.python_version(),
+            "platform": platform.platform(),
+            "pyyaml": pyyaml_version,
+        },
         "validation": {
-            "status": "passed_locally",
-            "commands": [
-                "python3 scripts/build_readme.py --check",
-                "python3 scripts/build_assets.py --check",
-                "python3 scripts/build_atlas.py --check",
-                "python3 scripts/validate_registry.py",
-                "python3 scripts/check_secrets.py",
-            ],
+            "status": "passed" if passed else "failed",
+            "commands": results,
         },
         "unresolved": [
             "LinkedIn article permalinks not recovered",
-            "2014/2016/2018 historical milestone sources pending",
             "Refactories formal marketing identity pending",
             "Black Moth formal brand manual pending",
-            "GitHub Pages and personal domain not enabled",
+            "Personal domain not selected",
             "Account biography, pins and LinkedIn require owner action",
             "Independent visual, accessibility and usability review pending",
             "Repository content licence not specified",
@@ -58,7 +102,9 @@ def main() -> None:
         "files": files,
     }
     (ROOT / "release-manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
-    print("WROTE release-manifest.json")
+    print(f"WROTE release-manifest.json ({manifest['validation']['status']})")
+    if not passed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

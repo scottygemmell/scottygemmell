@@ -1,0 +1,14 @@
+published_case_studies:
+  - industrial-vision.md
+  - industrial-engineering-history.md
+  - resilient-media.md
+  - enterprise-intelligence.md
+  - engineering-assurance.md
+allowed_portfolio_files:
+  - README.md
+  - publications.md
+  - industrial-vision.md
+  - industrial-engineering-history.md
+  - resilient-media.md
+  - enterprise-intelligence.md
+  - engineering-assurance.md

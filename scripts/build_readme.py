@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Generate README.md from the approved V5 evidence registry."""
+"""Generate README.md from the approved V6 evidence registry."""
 from __future__ import annotations
 
 import argparse
+import os
 import re
 from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get("PROFILE_ROOT", Path(__file__).resolve().parents[1]))
 DATA = ROOT / "data"
 
 
@@ -25,13 +26,11 @@ def main() -> None:
     achievements = load("achievements.yaml")["achievements"]
     capabilities = load("capabilities.yaml")
     projects = load("projects.yaml")["projects"]
-    sources = {s["id"]: s for s in load("sources.yaml")["sources"]}
+    publications = load("publications.yaml")["publications"]
 
-    def link(source_id: str) -> str:
-        source = sources[source_id]
-        return f"[{source['title']}]({source['url']})"
-
-    approved = [a for a in achievements if a["publication_status"] == "approved"]
+    approved = {a["id"]: a for a in achievements if a["publication_status"] == "approved"}
+    featured_ids = identity.get("featured_achievements") or list(approved)[:3]
+    featured = [approved[i] for i in featured_ids if i in approved]
 
     lines: list[str] = []
     lines.append(f"# {identity['name']}")
@@ -46,23 +45,7 @@ def main() -> None:
     lines.append("")
     lines.append(identity["current_focus"])
     lines.append("")
-    lines.append(
-        f"[LinkedIn]({identity['links']['linkedin']}) · {identity['location']}"
-    )
-    lines.append("")
-    lines.append("## Selected achievements")
-    lines.append("")
-    for achievement in approved:
-        evidence = []
-        for item in achievement.get("evidence", []):
-            source = sources.get(item["source_id"])
-            if source:
-                evidence.append(link(item["source_id"]))
-        suffix = f" Evidence: {', '.join(evidence)}." if evidence else ""
-        lines.append(
-            f"- **{achievement['title']}** — {achievement['outcome'].strip()} "
-            f"*{achievement['contribution']}.*{suffix}"
-        )
+    lines.append(f"[LinkedIn]({identity['links']['linkedin']}) · {identity['location']}")
     lines.append("")
     lines.append("## Engineering Systems Atlas")
     lines.append("")
@@ -75,17 +58,38 @@ def main() -> None:
     lines.append("")
     lines.append(
         "A conceptual map of the engineering territory, not a claim that the three "
-        "ecosystems are one deployed platform. [Open the full atlas](assets/architecture/desktop.svg) "
+        "ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) "
         "or read the [accessible description](assets/architecture/accessible-description.md)."
     )
     lines.append("")
-    lines.append("## Current engineering")
+    lines.append("## Selected achievements")
+    lines.append("")
+    for achievement in featured:
+        text = achievement.get("readme_text") or achievement["outcome"]
+        link = achievement.get("readme_link")
+        label = achievement.get("readme_link_label")
+        suffix = f" [{label}]({link})." if link and label else ""
+        lines.append(
+            f"- **{achievement['title']}.** {text.strip()} "
+            f"*{achievement['contribution']}.*{suffix}"
+        )
+    lines.append("")
+    lines.append("## Engineering history")
+    lines.append("")
+    lines.append(
+        "The industrial chronology runs from the 2012 J.J. Richards operational "
+        "vision engagement through the 2016 public launch, topVIEW surround vision "
+        "and the SRXGlobal manufacturing agreement to the 2018 and 2022 mining "
+        "architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md)."
+    )
     lines.append("")
     maturity_labels = {
         "historical_commercial": "Historical commercial work.",
         "released_and_preview": "Released and preview capabilities.",
         "public_platform_description": "Public platform description; authenticated application.",
     }
+    lines.append("## Current engineering")
+    lines.append("")
     for ecosystem in capabilities["ecosystems"]:
         name = ecosystem["name"]
         role = ecosystem["role"]
@@ -103,22 +107,8 @@ def main() -> None:
         maturity = maturity_labels.get(ecosystem.get("maturity"), ecosystem.get("maturity", ""))
         lines.append(f"- **{label} — {role}.** {maturity}")
     lines.append("")
-    lines.append("## Research and writing")
-    lines.append("")
-    lines.append(
-        "Selected writing is catalogued in [publications](portfolio/publications.md), "
-        "with titles, dates and subject classifications. Individual article permalinks "
-        "remain pending verification; they are not guessed."
-    )
-    lines.append("")
     lines.append("## Selected demonstrations")
     lines.append("")
-    lines.append(
-        "- [Engineering portfolio](portfolio/README.md) — case studies across industrial perception, resilient media, enterprise intelligence and engineering assurance."
-    )
-    lines.append(
-        "- [Engineering Systems Atlas](atlas/README.md) — an accessible interactive map of disciplines, capabilities, maturity and evidence. Hosting is pending GitHub Pages approval."
-    )
     lines.append(
         "- [Patinas public claim table](https://rustysockets.io/patinas/claims/) and "
         "[evidence summary](https://rustysockets.io/patinas/evidence/) — inspect the measurement conditions, claim IDs and stated limits."
@@ -129,6 +119,17 @@ def main() -> None:
     lines.append(
         "- [Engineering assurance case study](portfolio/engineering-assurance.md) — see how a failed acceptance result remains part of the public record."
     )
+    lines.append("")
+    lines.append("## Research and writing")
+    lines.append("")
+    lines.append("Selected publications:")
+    lines.append("")
+    for publication in publications[:3]:
+        lines.append(
+            f"- [{publication['title']}]({publication['canonical_url']}) — {publication['summary']}"
+        )
+    lines.append("")
+    lines.append("See the [full publication catalogue](portfolio/publications.md) for the rest.")
     lines.append("")
     lines.append("## Collaboration")
     lines.append("")

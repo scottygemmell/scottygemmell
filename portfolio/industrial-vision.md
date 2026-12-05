@@ -49,6 +49,7 @@ No installation count, fleet-size figure or customer deployment count is claimed
 
 ## 08. Evidence
 
+- [Industrial engineering history](industrial-engineering-history.md) — chronology from the 2012 J.J. Richards engagement through topVIEW and the SRXGlobal manufacturing agreement.
 - Black Moth systems catalogue: <https://www.blackmoth.com/systems>
 - Trade Trucks coverage: <https://www.tradetrucks.com.au/black-moth-unveils-vision-system-for-heavy-vehicles/>
 - Roads & Infrastructure coverage: <https://roadsonline.com.au/innovative-blind-spot-prevention-system-assists-heavy-vehicle-operators/>
