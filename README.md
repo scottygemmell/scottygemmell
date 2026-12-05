@@ -19,7 +19,7 @@ My current engineering interests extend from dependable edge infrastructure to t
   <img src="assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
 </picture>
 
-A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) or read the [accessible description](assets/architecture/accessible-description.md).
+A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) to inspect individual components, or read the [accessible description](assets/architecture/accessible-description.md).
 
 ## Selected achievements
 

@@ -16,11 +16,77 @@ import yaml
 ROOT = Path(os.environ.get("PROFILE_ROOT", Path(__file__).resolve().parents[1]))
 DATA = ROOT / "data"
 SVG_NS = "{http://www.w3.org/2000/svg}"
+SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv"}
 STATUSES = {"approved", "draft", "blocked", "withdrawn"}
 PUBLICATION_STATUSES = {"verified", "permalink_pending", "withdrawn"}
 PROVENANCE = {"first_party", "independent", "mixed"}
 ACCESSIBILITY = {"public", "restricted", "local"}
 VERIFICATION = {"content_verified", "access_blocked", "local_verified", "unverified"}
+CLASSIFICATIONS = {
+    "independently_documented", "commercially_demonstrated", "publicly_demonstrated",
+    "engineering_verified", "self_reported", "research", "planned",
+}
+CLAIM_TYPES = {
+    "commercial_launch", "product_capability", "historical_engagement", "partnership",
+    "manufacturing_agreement", "architecture_description", "engineering_capability",
+    "platform_description", "assurance_practice",
+}
+APPLICABILITY = {"public_record", "laboratory", "field_trial", "documentation", "local"}
+ENGINEERING_CLAIMS = {"engineering_capability", "assurance_practice"}
+ENGINEERING_EVIDENCE = {"engineering_evidence_summary", "documentation", "source_code"}
+
+# Claim types each evidence type is permitted to support.
+EVIDENCE_SUPPORT = {
+    "independent_reporting": {
+        "commercial_launch", "product_capability", "historical_engagement",
+        "architecture_description", "partnership",
+    },
+    "sponsored_industry_feature": {
+        "historical_engagement", "partnership", "architecture_description",
+        "product_capability",
+    },
+    "press_release": {"product_capability", "commercial_launch", "architecture_description"},
+    "trade_press_announcement": {
+        "manufacturing_agreement", "commercial_launch", "product_capability",
+    },
+    "product_documentation": {"product_capability", "architecture_description"},
+    "product_website": {
+        "product_capability", "platform_description", "architecture_description",
+    },
+    "engineering_evidence_summary": {"engineering_capability", "assurance_practice"},
+    "documentation": {
+        "engineering_capability", "assurance_practice", "architecture_description",
+    },
+    "professional_profile": {"historical_engagement"},
+    "source_code": {
+        "engineering_capability", "product_capability", "platform_description",
+        "architecture_description",
+    },
+    "repository": {"assurance_practice", "engineering_capability", "architecture_description"},
+    "research_identity": {"historical_engagement"},
+}
+
+# The classification an achievement may claim for a given evidence type.
+CLASSIFICATION_OF_TYPE = {
+    "independent_reporting": "independently_documented",
+    "sponsored_industry_feature": "self_reported",
+    "press_release": "self_reported",
+    "trade_press_announcement": "self_reported",
+    "product_documentation": "self_reported",
+    "product_website": "self_reported",
+    "engineering_evidence_summary": "engineering_verified",
+    "documentation": "publicly_demonstrated",
+    "professional_profile": "self_reported",
+    "source_code": "self_reported",
+    "repository": "publicly_demonstrated",
+    "research_identity": "self_reported",
+}
+
+LINK_PATTERNS = (
+    re.compile(r"\]\((https?://[^)\s]+)\)"),
+    re.compile(r"<(https?://[^>\s]+)>"),
+    re.compile(r'(?:href|src)=["\'](https?://[^"\']+)["\']'),
+)
 
 
 def load(name: str):
@@ -68,21 +134,51 @@ def validate_registry() -> dict:
         assert source["verification"]["status"] in VERIFICATION, source["verification"]["status"]
 
     for achievement in achievements:
-        for key in ("id", "title", "period", "organisation", "contribution", "contribution_categories", "outcome", "evidence", "publication_status"):
+        for key in (
+            "id", "title", "period", "organisation", "claim_type", "contribution",
+            "contribution_categories", "outcome", "evidence", "publication_status",
+        ):
             assert key in achievement, f"{achievement.get('id')} missing {key}"
         assert achievement["publication_status"] in STATUSES, achievement["publication_status"]
         assert achievement["publication_status"] == "approved", (
             f"unapproved achievement in public registry: {achievement['id']}"
         )
+        assert achievement["claim_type"] in CLAIM_TYPES, achievement["claim_type"]
         assert achievement["contribution_categories"], achievement["id"]
         assert achievement["evidence"], f"{achievement['id']} approved without evidence"
         assert achievement.get("last_verified"), f"{achievement['id']} approved without last_verified"
         verified_source = False
+        claim_supported = False
+        engineering_supported = False
         for item in achievement["evidence"]:
-            assert item["source_id"] in sources, f"{achievement['id']} references unknown {item['source_id']}"
-            if sources[item["source_id"]]["verification"]["status"] in {"content_verified", "local_verified"}:
+            source = sources.get(item["source_id"])
+            assert source is not None, f"{achievement['id']} references unknown {item['source_id']}"
+            assert item["classification"] in CLASSIFICATIONS, item["classification"]
+            assert item.get("applicability") in APPLICABILITY, (
+                f"{achievement['id']} {item['source_id']} has no valid applicability"
+            )
+            expected = CLASSIFICATION_OF_TYPE[source["evidence_type"]]
+            assert item["classification"] == expected, (
+                f"{achievement['id']} {item['source_id']} claims {item['classification']} "
+                f"but {source['evidence_type']} supports {expected}"
+            )
+            assert source["accessibility"] == "public", (
+                f"{achievement['id']} cites non-public {item['source_id']}"
+            )
+            if source["verification"]["status"] in {"content_verified", "local_verified"}:
                 verified_source = True
+            if achievement["claim_type"] in EVIDENCE_SUPPORT.get(source["evidence_type"], set()):
+                claim_supported = True
+            if source["evidence_type"] in ENGINEERING_EVIDENCE and item["classification"] == "engineering_verified":
+                engineering_supported = True
         assert verified_source, f"{achievement['id']} has no content-verified source"
+        assert claim_supported, (
+            f"{achievement['id']} claim type {achievement['claim_type']} is not supported by any evidence type"
+        )
+        if achievement["claim_type"] in ENGINEERING_CLAIMS:
+            assert engineering_supported, (
+                f"{achievement['id']} makes an engineering claim without engineering evidence"
+            )
 
     featured = identity.get("featured_achievements", [])
     assert featured, "identity has no featured_achievements"
@@ -142,6 +238,27 @@ def validate_registry() -> dict:
         "publications": publications,
         "sources": sources,
     }
+
+
+def public_tree() -> set[str]:
+    files = set()
+    for path in ROOT.rglob("*"):
+        if not path.is_file():
+            continue
+        relative = path.relative_to(ROOT)
+        if any(part in SKIP_DIRS for part in relative.parts):
+            continue
+        files.add(relative.as_posix())
+    return files
+
+
+def validate_public_tree() -> None:
+    approved = set(load("public-files.yaml")["files"])
+    actual = public_tree()
+    unexpected = sorted(actual - approved)
+    missing = sorted(approved - actual)
+    assert not unexpected, f"unapproved files in public release: {unexpected}"
+    assert not missing, f"approved files missing from public tree: {missing}"
 
 
 def validate_publication_containment(registry: dict) -> None:
@@ -215,6 +332,70 @@ def svg_sizes(svg_path: Path, viewport: int) -> list[tuple[str, float]]:
     return results
 
 
+def svg_text_records(svg_path: Path) -> list[tuple[str, str, str, float]]:
+    """Resolve each text element's fill and the smallest containing rect fill."""
+    root = ET.parse(svg_path).getroot()
+    rects = []
+    for element in root.iter(f"{SVG_NS}rect"):
+        fill = element.get("fill")
+        if not fill or not fill.startswith("#"):
+            continue
+        try:
+            x = float(element.get("x", "0"))
+            y = float(element.get("y", "0"))
+            width = float(element.get("width", "0"))
+            height = float(element.get("height", "0"))
+        except (TypeError, ValueError):
+            continue
+        rects.append((x, y, width, height, fill))
+
+    records = []
+
+    def walk(element, inherited_fill, inherited_size):
+        fill = element.get("fill", inherited_fill)
+        size = element.get("font-size", inherited_size)
+        if element.tag == f"{SVG_NS}text":
+            try:
+                tx = float(element.get("x", "0"))
+                ty = float(element.get("y", "0"))
+            except ValueError:
+                tx = ty = 0.0
+            records.append((element.text or "", fill, size, tx, ty))
+        for child in element:
+            walk(child, fill, size)
+
+    walk(root, "#1F2933", "20")
+
+    resolved = []
+    for text, fill, size, tx, ty in records:
+        try:
+            size_value = float(size)
+        except (TypeError, ValueError):
+            size_value = 20.0
+        point_y = ty - size_value * 0.35
+        candidates = [
+            rect for rect in rects
+            if rect[0] <= tx <= rect[0] + rect[2] and rect[1] <= point_y <= rect[1] + rect[3]
+        ]
+        if not candidates:
+            continue
+        background = min(candidates, key=lambda rect: rect[2] * rect[3])[4]
+        resolved.append((text, fill, background, size_value))
+    return resolved
+
+
+def validate_svg_contrast(svg_path: Path) -> None:
+    for text, fill, background, size in svg_text_records(svg_path):
+        if not fill or not fill.startswith("#"):
+            continue
+        minimum = 3.0 if size >= 24 else 4.5
+        ratio = contrast_ratio(fill, background)
+        assert ratio >= minimum, (
+            f"{svg_path.name}: {text!r} uses {fill} on {background} at {ratio:.2f}:1, "
+            f"below {minimum:.1f}:1"
+        )
+
+
 def validate_assets() -> None:
     required = ["desktop.svg", "dark.svg", "light.svg", "compact-dark.svg", "compact-light.svg", "mobile.svg"]
     for name in required:
@@ -229,19 +410,9 @@ def validate_assets() -> None:
         raw = (ROOT / "assets/architecture" / name).read_text()
         assert "Scott Gemmell" not in raw, f"{name} repeats the personal name inside the atlas"
 
-    light = (ROOT / "assets/architecture/compact-light.svg").read_text()
-    contrast_pairs = [
-        ("#1C4A0A", "#FFFFFF", "Black Moth heading"),
-        ("#8A2D12", "#FFFFFF", "RustySockets heading"),
-        ("#2F4F1A", "#FFFFFF", "Refactories heading"),
-        ("#205C54", "#F7F4EE", "information-flow label"),
-        ("#52606D", "#F7F4EE", "muted text"),
-    ]
-    for foreground, background, label in contrast_pairs:
-        assert foreground in light, f"expected light-theme colour missing: {label}"
-        ratio = contrast_ratio(foreground, background)
-        assert ratio >= 4.5, f"{label} contrast {ratio:.2f} is below 4.5"
-    print("PASS: registry schema, containment, README, mobile legibility and light-theme contrast.")
+    for name in ("compact-light.svg", "compact-dark.svg"):
+        validate_svg_contrast(ROOT / "assets/architecture" / name)
+    print("PASS: registry schema, containment, README, mobile legibility and per-text contrast.")
 
 
 def validate_atlas() -> None:
@@ -254,9 +425,16 @@ def validate_atlas() -> None:
     data = json.loads(generated.removeprefix("window.ATLAS_DATA = ").rstrip(";\n"))
     assert data["source_index"], "atlas source index missing"
     node_ids = {node["id"] for node in data["nodes"]}
+    assert len(node_ids) == len(data["nodes"]), "duplicate atlas node id"
     for node in data["nodes"]:
         for evidence_id in node["evidence_ids"]:
             assert evidence_id in data["source_index"], f"{node['id']} references unknown evidence {evidence_id}"
+        for relationship in node["relationships"]:
+            assert relationship["target"] in node_ids, (
+                f"{node['id']} links to unknown node {relationship['target']}"
+            )
+            assert relationship.get("type"), f"{node['id']} relationship lacks a type"
+            assert relationship.get("semantics"), f"{node['id']} relationship lacks semantics"
         doc = node.get("public_documentation")
         if doc and not str(doc).startswith("https://"):
             assert (ROOT / str(doc)).exists(), f"{node['id']} has unresolved documentation {doc}"
@@ -265,6 +443,13 @@ def validate_atlas() -> None:
         for node_id in ids:
             assert node_id in node_ids, f"{mode} references unknown {node_id}"
     html = (ROOT / "atlas/index.html").read_text()
+    hotspot_nodes = set(re.findall(r'data-node="([^"]+)"', html))
+    assert hotspot_nodes, "atlas illustration has no hotspots"
+    for node_id in hotspot_nodes:
+        assert node_id in node_ids, f"hotspot references unknown node {node_id}"
+        assert any(node_id in ids for ids in data["mode_nodes"].values()), (
+            f"hotspot {node_id} is not reachable in any mode"
+        )
     for src in re.findall(r'<script src="([^"]+)"', html):
         assert not src.startswith(("http://", "https://", "//")), f"external script: {src}"
     assert "atlas-hotspot" in html, "atlas illustration is not interactive"
@@ -274,11 +459,23 @@ def validate_atlas() -> None:
     print("PASS: interactive atlas data, hotspots, evidence links and static application.")
 
 
+def extract_external_links(text: str) -> set[str]:
+    urls = set()
+    for pattern in LINK_PATTERNS:
+        for url in pattern.findall(text):
+            urls.add(url.rstrip(".,;:"))
+    return urls
+
+
 def probe_links() -> None:
-    files = [ROOT / "README.md", *sorted((ROOT / "portfolio").glob("*.md"))]
+    files = [
+        ROOT / "README.md",
+        *sorted((ROOT / "portfolio").glob("*.md")),
+        ROOT / "atlas" / "index.html",
+    ]
     urls = set()
     for path in files:
-        urls.update(re.findall(r"\]\((https://[^)]+)\)", path.read_text()))
+        urls.update(extract_external_links(path.read_text()))
     broken = []
     for url in sorted(urls):
         try:
@@ -305,6 +502,7 @@ def main() -> None:
     parser.add_argument("--links", action="store_true")
     args = parser.parse_args()
     registry = validate_registry()
+    validate_public_tree()
     validate_publication_containment(registry)
     validate_readme(registry)
     validate_assets()
