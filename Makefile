@@ -3,12 +3,14 @@
 build:
 	python3 scripts/build_readme.py
 	python3 scripts/build_assets.py
+	python3 scripts/build_chronology.py
 	python3 scripts/build_atlas.py
 	python3 scripts/build_public_files.py
 
 check:
 	python3 scripts/build_readme.py --check
 	python3 scripts/build_assets.py --check
+	python3 scripts/build_chronology.py --check
 	python3 scripts/build_atlas.py --check
 	python3 scripts/build_public_files.py --check
 	python3 scripts/validate_registry.py

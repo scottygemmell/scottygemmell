@@ -21,6 +21,7 @@ COMMANDS = [
     ("Public file manifest", [sys.executable, "scripts/build_public_files.py", "--check"]),
     ("README reproducibility", [sys.executable, "scripts/build_readme.py", "--check"]),
     ("Asset reproducibility", [sys.executable, "scripts/build_assets.py", "--check"]),
+    ("Chronology reproducibility", [sys.executable, "scripts/build_chronology.py", "--check"]),
     ("Atlas reproducibility", [sys.executable, "scripts/build_atlas.py", "--check"]),
     ("Registry and containment", [sys.executable, "scripts/validate_registry.py"]),
     ("Secret scan", [sys.executable, "scripts/check_secrets.py"]),

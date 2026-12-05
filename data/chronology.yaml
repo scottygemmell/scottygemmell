@@ -1,0 +1,60 @@
+title: Industrial engineering chronology
+subtitle: Publicly evidenced milestones · 2012–2022
+note: Conceptual chronology. Customer fleet sizes are not installation counts; sponsored features are first-party sources.
+
+milestones:
+  - id: CHR-2012
+    period: "2012"
+    label: J.J. Richards engagement
+    title: J.J. Richards operational vision engagement
+    detail: Co-developed operational computer and vision platform for a heavy-vehicle fleet.
+    evidence: [SRC-015]
+    classification: self_reported
+
+  - id: CHR-2014
+    period: "2014"
+    label: Industry partnership
+    title: J.J. Richards industry partnership
+    detail: Partnership formed to extend the platform to the wider waste-management industry.
+    evidence: [SRC-015]
+    classification: self_reported
+
+  - id: CHR-2016-04
+    period: "Apr 2016"
+    label: Public launch
+    title: Industrial machine vision public launch
+    detail: Launched and covered by independent Australian heavy-vehicle and road publications.
+    evidence: [SRC-002, SRC-003]
+    classification: independently_documented
+
+  - id: CHR-2016-06
+    period: "Jun 2016"
+    label: topVIEW surround vision
+    title: topVIEW surround-vision feature
+    detail: Four camera streams stitched into a perimeter view on an operator display.
+    evidence: [SRC-016]
+    classification: self_reported
+
+  - id: CHR-2016-08
+    period: "Aug 2016"
+    label: SRXGlobal manufacturing
+    title: SRXGlobal manufacturing agreement
+    detail: Turnkey electronics manufacturing agreement for atlasMX and related product lines.
+    evidence: [SRC-017]
+    classification: self_reported
+
+  - id: CHR-2018-11
+    period: "Nov 2018"
+    label: Mining architecture
+    title: Mining-industry architecture feature
+    detail: atlasMX camera, vision server, display, recording and field trialling described.
+    evidence: [SRC-015]
+    classification: self_reported
+
+  - id: CHR-2022-01
+    period: "Jan 2022"
+    label: cometMX generation
+    title: cometMX generation architecture
+    detail: cometMX-180 camera, viewMT-101 display, tigerMX-5 server and AI-assisted detection.
+    evidence: [SRC-018]
+    classification: self_reported

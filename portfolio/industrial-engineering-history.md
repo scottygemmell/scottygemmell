@@ -4,6 +4,13 @@
 
 This chronology reconstructs the public industrial engineering record from first-party releases, sponsored industry features and independent coverage. It distinguishes the evidence type for each milestone and avoids treating a customer fleet size as a verified installation count.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/chronology-dark.svg">
+  <img src="../assets/architecture/chronology-light.svg" alt="Illustrated industrial engineering chronology from 2012 to 2022.">
+</picture>
+
+[Open the full desktop chronology](../assets/architecture/chronology-desktop-light.svg) · [Accessible description](../assets/architecture/chronology-description.md).
+
 ## 2012 — J.J. Richards operational vision engagement
 
 A waste-management operator sought a combined operational computer and vision platform for a heavy-vehicle fleet. Existing technology was described as inadequate in quality, capability or integration. Black Moth was engaged to co-develop an integrated platform.

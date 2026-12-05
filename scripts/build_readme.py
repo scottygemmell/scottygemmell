@@ -77,10 +77,18 @@ def main() -> None:
     lines.append("## Engineering history")
     lines.append("")
     lines.append(
+        '<picture>\n'
+        '  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/chronology-dark.svg">\n'
+        '  <img src="assets/architecture/chronology-light.svg" alt="Illustrated industrial engineering chronology from 2012 to 2022.">\n'
+        '</picture>'
+    )
+    lines.append("")
+    lines.append(
         "The industrial chronology runs from the 2012 J.J. Richards operational "
         "vision engagement through the 2016 public launch, topVIEW surround vision "
         "and the SRXGlobal manufacturing agreement to the 2018 and 2022 mining "
-        "architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md)."
+        "architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md) "
+        "or the [accessible chronology description](assets/architecture/chronology-description.md)."
     )
     lines.append("")
     maturity_labels = {

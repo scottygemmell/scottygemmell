@@ -396,6 +396,44 @@ def validate_svg_contrast(svg_path: Path) -> None:
         )
 
 
+def validate_chronology() -> None:
+    data = load("chronology.yaml")
+    sources = unique(load("sources.yaml")["sources"], "id", "source")
+    milestones = data["milestones"]
+    assert milestones, "chronology has no milestones"
+    seen = set()
+    for milestone in milestones:
+        for key in ("id", "period", "label", "title", "detail", "evidence", "classification"):
+            assert key in milestone, f"{milestone.get('id')} missing {key}"
+        assert milestone["id"] not in seen, f"duplicate chronology id: {milestone['id']}"
+        seen.add(milestone["id"])
+        assert milestone["classification"] in {"independently_documented", "self_reported"}
+        assert milestone["evidence"], f"{milestone['id']} has no evidence"
+        provenances = set()
+        for source_id in milestone["evidence"]:
+            assert source_id in sources, f"{milestone['id']} references unknown {source_id}"
+            provenances.add(sources[source_id]["provenance"])
+        if milestone["classification"] == "independently_documented":
+            assert "independent" in provenances, f"{milestone['id']} lacks an independent source"
+        else:
+            assert "first_party" in provenances or "mixed" in provenances, (
+                f"{milestone['id']} lacks a first-party source"
+            )
+    for name, viewport in (
+        ("chronology-light.svg", 320),
+        ("chronology-dark.svg", 320),
+        ("chronology-desktop-light.svg", 768),
+        ("chronology-desktop-dark.svg", 768),
+    ):
+        path = ROOT / "assets/architecture" / name
+        assert path.exists(), name
+        sizes = svg_sizes(path, viewport)
+        assert sizes and min(size for _, size in sizes) >= 12, f"{name} has labels below 12px"
+        validate_svg_contrast(path)
+    assert (ROOT / "assets/architecture/chronology-description.md").exists(), "chronology description missing"
+    print("PASS: illustrated chronology data, assets and contrast.")
+
+
 def validate_assets() -> None:
     required = ["desktop.svg", "dark.svg", "light.svg", "compact-dark.svg", "compact-light.svg", "mobile.svg"]
     for name in required:
@@ -506,6 +544,7 @@ def main() -> None:
     validate_publication_containment(registry)
     validate_readme(registry)
     validate_assets()
+    validate_chronology()
     validate_atlas()
     if args.links:
         probe_links()

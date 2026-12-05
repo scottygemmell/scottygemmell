@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Industrial engineering chronology</title>
+<desc id="desc">A horizontal timeline of 7 publicly evidenced industrial engineering milestones from 2012 to 2022. Detail and limits follow in the compact chronology and accessible description.</desc>
+<rect width="1200" height="400" rx="18" fill="#10161C"/>
+<rect x="6" y="6" width="1188" height="388" rx="14" fill="none" stroke="#2C3A45"/>
+<text x="40" y="44" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#F2F6F8">Industrial engineering chronology</text>
+<text x="40" y="76" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#93A6B3">Publicly evidenced milestones · 2012–2022</text>
+<path d="M70 210H1130" stroke="#62BD19" stroke-width="2" opacity=".55"/>
+<circle cx="70.0" cy="210" r="7" fill="#62BD19"/>
+<circle cx="70.0" cy="210" r="3" fill="#10161C"/>
+<text x="70.0" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">2012</text>
+<text x="70.0" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">J.J. Richards</text>
+<text x="70.0" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">engagement</text>
+<circle cx="246.7" cy="210" r="7" fill="#62BD19"/>
+<circle cx="246.7" cy="210" r="3" fill="#10161C"/>
+<text x="246.7" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">2014</text>
+<text x="246.7" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">Industry</text>
+<text x="246.7" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">partnership</text>
+<circle cx="423.3" cy="210" r="7" fill="#62BD19"/>
+<circle cx="423.3" cy="210" r="3" fill="#10161C"/>
+<text x="423.3" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">Apr 2016</text>
+<text x="423.3" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">Public launch</text>
+<circle cx="600.0" cy="210" r="7" fill="#62BD19"/>
+<circle cx="600.0" cy="210" r="3" fill="#10161C"/>
+<text x="600.0" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">Jun 2016</text>
+<text x="600.0" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">topVIEW surround</text>
+<text x="600.0" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">vision</text>
+<circle cx="776.7" cy="210" r="7" fill="#62BD19"/>
+<circle cx="776.7" cy="210" r="3" fill="#10161C"/>
+<text x="776.7" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">Aug 2016</text>
+<text x="776.7" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">SRXGlobal</text>
+<text x="776.7" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">manufacturing</text>
+<circle cx="953.3" cy="210" r="7" fill="#62BD19"/>
+<circle cx="953.3" cy="210" r="3" fill="#10161C"/>
+<text x="953.3" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">Nov 2018</text>
+<text x="953.3" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">Mining</text>
+<text x="953.3" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">architecture</text>
+<circle cx="1130.0" cy="210" r="7" fill="#62BD19"/>
+<circle cx="1130.0" cy="210" r="3" fill="#10161C"/>
+<text x="1130.0" y="184" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#8DD94D">Jan 2022</text>
+<text x="1130.0" y="246" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">cometMX</text>
+<text x="1130.0" y="272" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#F2F6F8">generation</text>
+<text x="40" y="360" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#93A6B3">Detail, evidence and limits: see the compact chronology and accessible description.</text>
+</svg>
