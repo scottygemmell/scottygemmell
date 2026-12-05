@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="760" viewBox="0 0 760 760" role="img" aria-labelledby="title desc">
+<title id="title">Scott Gemmell — five-discipline systems architecture</title>
+<desc id="desc">A conceptual capability map, not a deployed topology. Five layers run from perception at the bottom to governance at the top: perception observes the physical world; infrastructure moves and preserves information; knowledge represents what is known; intelligence reasons and coordinates; governance keeps actions accountable. Black Moth contributes core perception and contributing edge infrastructure. RustySockets contributes core infrastructure and contributing knowledge transport. Refactories contributes core knowledge, intelligence and governance, with contributing event infrastructure. A graphite rail spans all five layers to represent Scott Gemmell’s personal engineering scope. Solid cells are core capabilities; outlined cells are contributing capabilities.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#151D24"/><stop offset="1" stop-color="#0B1014"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#22303A" stroke-opacity=".55" stroke-width=".7"/></pattern>
+</defs>
+<rect width="760" height="760" rx="22" fill="url(#bg)"/>
+<rect x="8" y="8" width="744" height="744" rx="16" fill="url(#grid)" stroke="#26343E"/>
+<text x="24" y="48" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">SCOTT GEMMELL</text>
+<text x="24" y="80" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="500" text-anchor="start">Systems architecture across five disciplines</text>
+<circle cx="724" cy="48" r="24" fill="#17222B" stroke="#C8D2D9" stroke-width="1.5"/>
+<text x="724" y="56" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">SG</text>
+<path d="M28 94H732" stroke="#26343E" stroke-width="1.4"/>
+<text x="311.5" y="128" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Black Moth</text>
+<rect x="240" y="138" width="143" height="3" rx="1.5" fill="#62BD19"/>
+<text x="491.5" y="128" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">RustySockets</text>
+<rect x="420" y="138" width="143" height="3" rx="1.5" fill="#E9743E"/>
+<text x="671.5" y="128" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Refactories</text>
+<rect x="600" y="138" width="143" height="3" rx="1.5" fill="#62BD1F"/>
+<path d="M16 150V722" stroke="#C8D2D9" stroke-width="2"/>
+<circle cx="16" cy="150" r="4" fill="#C8D2D9"/>
+<circle cx="16" cy="204.0" r="4" fill="#C8D2D9"/>
+<text x="24" y="184" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">05</text>
+<text x="60" y="216" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Governance</text>
+<rect x="230" y="150" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="410" y="150" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="590" y="150" width="163" height="108" rx="12" fill="#62BD1F" fill-opacity=".14" stroke="#62BD1F" stroke-width="2.2"/><rect x="591" y="166" width="4" height="76" rx="2" fill="#62BD1F"/><circle cx="735" cy="168" r="4" fill="#62BD1F"/><g transform="translate(639.5 172.0)" fill="none" stroke="#62BD1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+        <path d="M32 6 54 14v16c0 14-10 23-22 28-12-5-22-14-22-28V14Z" fill="#62BD1F" fill-opacity=".12"/>
+        <path d="M32 6 54 14v16c0 14-10 23-22 28-12-5-22-14-22-28V14Z"/>
+        <path d="m22 32 7 8 14-17" stroke-width="3.5"/>
+        <path d="M8 56h48" stroke-opacity=".55"/>
+        <circle cx="20" cy="56" r="2.5" fill="#62BD1F" stroke="none"/>
+        <circle cx="32" cy="56" r="2.5" fill="#62BD1F" stroke="none"/>
+        <circle cx="44" cy="56" r="2.5" fill="#62BD1F" stroke="none"/></g>
+<circle cx="16" cy="320.0" r="4" fill="#C8D2D9"/>
+<text x="24" y="300" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">04</text>
+<text x="60" y="332" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Intelligence</text>
+<rect x="230" y="266" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="410" y="266" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="590" y="266" width="163" height="108" rx="12" fill="#62BD1F" fill-opacity=".14" stroke="#62BD1F" stroke-width="2.2"/><rect x="591" y="282" width="4" height="76" rx="2" fill="#62BD1F"/><circle cx="735" cy="284" r="4" fill="#62BD1F"/><g transform="translate(639.5 288.0)" fill="none" stroke="#62BD1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+        <path d="M32 8 52 28 32 48 12 28Z" fill="#62BD1F" fill-opacity=".12"/>
+        <path d="M32 20 40 28 32 36 24 28Z" fill="#62BD1F" fill-opacity=".38"/>
+        <circle cx="10" cy="54" r="5" fill="#62BD1F" fill-opacity=".2"/>
+        <circle cx="54" cy="54" r="5" fill="#62BD1F" fill-opacity=".2"/>
+        <circle cx="32" cy="60" r="5" fill="#62BD1F" fill-opacity=".2"/>
+        <path d="M15 50 27 38M49 50 37 38M27 56 30 60M37 56 34 60" stroke-dasharray="3 3"/></g>
+<circle cx="16" cy="436.0" r="4" fill="#C8D2D9"/>
+<text x="24" y="416" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">03</text>
+<text x="60" y="448" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Knowledge</text>
+<rect x="230" y="382" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="410" y="382" width="163" height="108" rx="12" fill="#E9743E" fill-opacity=".05" stroke="#E9743E" stroke-opacity=".45" stroke-width="1.8" stroke-dasharray="5 4"/><rect x="411" y="398" width="3" height="76" rx="1.5" fill="#E9743E" opacity=".45"/><circle cx="555" cy="400" r="4" fill="none" stroke="#E9743E" stroke-opacity=".55" stroke-width="1.4"/><g transform="translate(459.5 404.0)" fill="none" stroke="#E9743E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.62">
+        <path d="M12 40 24 16 42 24 52 46 32 54 12 40 42 24M24 16 32 54M42 24 12 40" opacity=".85"/>
+        <circle cx="12" cy="40" r="5" fill="#E9743E" fill-opacity=".18"/>
+        <circle cx="24" cy="16" r="5" fill="#E9743E" fill-opacity=".18"/>
+        <circle cx="42" cy="24" r="5" fill="#E9743E" fill-opacity=".18"/>
+        <circle cx="52" cy="46" r="5" fill="#E9743E" fill-opacity=".18"/>
+        <circle cx="32" cy="54" r="6" fill="#E9743E" fill-opacity=".38"/></g>
+<rect x="590" y="382" width="163" height="108" rx="12" fill="#62BD1F" fill-opacity=".14" stroke="#62BD1F" stroke-width="2.2"/><rect x="591" y="398" width="4" height="76" rx="2" fill="#62BD1F"/><circle cx="735" cy="400" r="4" fill="#62BD1F"/><g transform="translate(639.5 404.0)" fill="none" stroke="#62BD1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+        <path d="M12 40 24 16 42 24 52 46 32 54 12 40 42 24M24 16 32 54M42 24 12 40" opacity=".85"/>
+        <circle cx="12" cy="40" r="5" fill="#62BD1F" fill-opacity=".18"/>
+        <circle cx="24" cy="16" r="5" fill="#62BD1F" fill-opacity=".18"/>
+        <circle cx="42" cy="24" r="5" fill="#62BD1F" fill-opacity=".18"/>
+        <circle cx="52" cy="46" r="5" fill="#62BD1F" fill-opacity=".18"/>
+        <circle cx="32" cy="54" r="6" fill="#62BD1F" fill-opacity=".38"/></g>
+<circle cx="16" cy="552.0" r="4" fill="#C8D2D9"/>
+<text x="24" y="532" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">02</text>
+<text x="60" y="564" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Infrastructure</text>
+<rect x="230" y="498" width="163" height="108" rx="12" fill="#62BD19" fill-opacity=".05" stroke="#62BD19" stroke-opacity=".45" stroke-width="1.8" stroke-dasharray="5 4"/><rect x="231" y="514" width="3" height="76" rx="1.5" fill="#62BD19" opacity=".45"/><circle cx="375" cy="516" r="4" fill="none" stroke="#62BD19" stroke-opacity=".55" stroke-width="1.4"/><g transform="translate(279.5 520.0)" fill="none" stroke="#62BD19" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.62">
+        <path d="M6 22 20 15 34 22 20 29Z" fill="#62BD19" fill-opacity=".12"/>
+        <path d="M6 22v12l14 7 14-7V22M20 29v12"/>
+        <path d="M38 30h10l8 8v9H38z" fill="#62BD19" fill-opacity=".08"/>
+        <path d="M44 36h8M44 41h8"/>
+        <path d="M34 36h4M34 48h4" stroke-dasharray="3 3"/>
+        <path d="M20 8v7M20 0v4" stroke-dasharray="3 3"/>
+        <circle cx="20" cy="18" r="2.5" fill="#62BD19" stroke="none"/></g>
+<rect x="410" y="498" width="163" height="108" rx="12" fill="#E9743E" fill-opacity=".14" stroke="#E9743E" stroke-width="2.2"/><rect x="411" y="514" width="4" height="76" rx="2" fill="#E9743E"/><circle cx="555" cy="516" r="4" fill="#E9743E"/><g transform="translate(459.5 520.0)" fill="none" stroke="#E9743E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+        <path d="M6 22 20 15 34 22 20 29Z" fill="#E9743E" fill-opacity=".12"/>
+        <path d="M6 22v12l14 7 14-7V22M20 29v12"/>
+        <path d="M38 30h10l8 8v9H38z" fill="#E9743E" fill-opacity=".08"/>
+        <path d="M44 36h8M44 41h8"/>
+        <path d="M34 36h4M34 48h4" stroke-dasharray="3 3"/>
+        <path d="M20 8v7M20 0v4" stroke-dasharray="3 3"/>
+        <circle cx="20" cy="18" r="2.5" fill="#E9743E" stroke="none"/></g>
+<rect x="590" y="498" width="163" height="108" rx="12" fill="#62BD1F" fill-opacity=".05" stroke="#62BD1F" stroke-opacity=".45" stroke-width="1.8" stroke-dasharray="5 4"/><rect x="591" y="514" width="3" height="76" rx="1.5" fill="#62BD1F" opacity=".45"/><circle cx="735" cy="516" r="4" fill="none" stroke="#62BD1F" stroke-opacity=".55" stroke-width="1.4"/><g transform="translate(639.5 520.0)" fill="none" stroke="#62BD1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.62">
+        <path d="M6 22 20 15 34 22 20 29Z" fill="#62BD1F" fill-opacity=".12"/>
+        <path d="M6 22v12l14 7 14-7V22M20 29v12"/>
+        <path d="M38 30h10l8 8v9H38z" fill="#62BD1F" fill-opacity=".08"/>
+        <path d="M44 36h8M44 41h8"/>
+        <path d="M34 36h4M34 48h4" stroke-dasharray="3 3"/>
+        <path d="M20 8v7M20 0v4" stroke-dasharray="3 3"/>
+        <circle cx="20" cy="18" r="2.5" fill="#62BD1F" stroke="none"/></g>
+<circle cx="16" cy="668.0" r="4" fill="#C8D2D9"/>
+<text x="24" y="648" fill="#93A6B3" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" text-anchor="start">01</text>
+<text x="60" y="680" fill="#F2F6F8" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Perception</text>
+<rect x="230" y="614" width="163" height="108" rx="12" fill="#62BD19" fill-opacity=".14" stroke="#62BD19" stroke-width="2.2"/><rect x="231" y="630" width="4" height="76" rx="2" fill="#62BD19"/><circle cx="375" cy="632" r="4" fill="#62BD19"/><g transform="translate(279.5 636.0)" fill="none" stroke="#62BD19" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+        <path d="M6 38h28v14H6z" fill="#62BD19" fill-opacity=".12"/>
+        <path d="M12 33h12l4-6h10l4 6h8v19H6V38h6z" fill="#62BD19" fill-opacity=".08"/>
+        <circle cx="28" cy="42" r="5"/>
+        <circle cx="28" cy="42" r="2" fill="#62BD19" stroke="none"/>
+        <path d="M44 38c7-6 12-15 12-24M44 43c11 0 20-7 24-16" stroke-dasharray="3 4"/>
+        <path d="M2 58h52" stroke-opacity=".55"/>
+        <path d="M10 58v-4h8v4M34 58v-5h10v5" stroke-opacity=".55"/></g>
+<rect x="410" y="614" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<rect x="590" y="614" width="163" height="108" rx="12" fill="#141C23" stroke="#26343E" stroke-width="1.2"/>
+<circle cx="16" cy="722" r="4" fill="#C8D2D9"/>
+</svg>
