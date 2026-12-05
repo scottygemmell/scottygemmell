@@ -1,0 +1,73 @@
+projects:
+  - id: PRJ-001
+    name: Black Moth
+    category: industrial-perception
+    ecosystem: black_moth
+    status: historical_commercial
+    public_url: https://www.blackmoth.com/systems
+    summary: >-
+      Rugged industrial cameras, embedded vision computing, operator displays
+      and multi-camera awareness for heavy-machinery environments.
+    evidence: [SRC-001, SRC-002, SRC-003]
+    disclosure: public_product_catalogue
+  - id: PRJ-002
+    name: Patinas
+    category: resilient-video-transport
+    ecosystem: rustysockets
+    status: released_and_preview
+    public_url: https://rustysockets.io/patinas/
+    summary: >-
+      Edge-to-hub video transport with authenticated paths, recovery under
+      controlled impairment and durable media.
+    evidence: [SRC-004, SRC-005, SRC-006, SRC-008]
+    disclosure: public_site_claims_evidence_docs
+  - id: PRJ-003
+    name: Refactories
+    category: organisational-intelligence
+    ecosystem: refactories
+    status: public_platform_description
+    public_url: https://refactories.io
+    summary: >-
+      A knowledge-graph platform for governed execution, provenance and
+      integration across operational records.
+    evidence: [SRC-007]
+    disclosure: public_site_authenticated_application
+  - id: PRJ-004
+    name: Passivations
+    category: durable-media
+    status: ongoing_selective
+    public_url: null
+    summary: >-
+      Recording, retention and crash-recovery experiments for durable media.
+    evidence: []
+    disclosure: private_research
+  - id: PRJ-005
+    name: Oxides
+    category: event-infrastructure
+    status: ongoing_selective
+    public_url: null
+    summary: >-
+      Ordered publication, replay and resource-bounded event behaviour.
+    evidence: []
+    disclosure: private_research
+  - id: PRJ-006
+    name: Engineering Systems Atlas
+    category: professional-architecture
+    status: in_development
+    public_url: atlas/
+    summary: >-
+      An accessible, inspectable map of the engineering disciplines and public
+      evidence behind the professional portfolio.
+    evidence: []
+    disclosure: public_in_repository
+  - id: PRJ-007
+    name: Engineering Portfolio
+    category: professional-portfolio
+    status: in_development
+    public_url: portfolio/
+    summary: >-
+      Case studies spanning industrial vision, embedded engineering, fleet
+      intelligence, resilient media, durable infrastructure, enterprise
+      intelligence and engineering assurance.
+    evidence: []
+    disclosure: public_in_repository

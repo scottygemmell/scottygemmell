@@ -1,0 +1,33 @@
+id: identity.scott-gemmell
+name: Scott Gemmell
+roles:
+  - Technology Founder
+  - Systems Architect
+  - Industrial Innovator
+tagline: From physical machines to intelligent enterprises.
+principle: AI accelerates. Determinism sustains.
+summary: >-
+  I develop intelligent systems across the physical and digital worlds,
+  combining electronics, machine perception, distributed computing,
+  organisational knowledge and accountable autonomy.
+history: >-
+  As founder of Black Moth, I helped build and commercialise Australian-designed
+  industrial vision technology for demanding heavy-machinery environments.
+current_focus: >-
+  My current engineering interests extend from dependable edge infrastructure to
+  the architecture of increasingly autonomous organisations.
+location: Brisbane, Australia
+links:
+  github: https://github.com/scottygemmell
+  linkedin: https://au.linkedin.com/in/scottjgemmell
+  orcid: https://orcid.org/0009-0008-6596-806X
+orcid_status: profile_link_present_record_not_independently_verified
+engagement:
+  primary: Discuss a consequential engineering problem.
+  audiences:
+    - Deep-tech founders seeking founding technical architecture and product development.
+    - Industrial organisations evaluating machine vision, edge intelligence and autonomy strategy.
+    - Enterprise technology leaders designing governed AI and knowledge architecture.
+    - Investors requiring technical evaluation and engineering due diligence.
+    - Research organisations pursuing applied research and commercialisation collaboration.
+    - Technology companies seeking strategic architecture and technical advisory.

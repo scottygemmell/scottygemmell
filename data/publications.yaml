@@ -1,0 +1,46 @@
+publications:
+  - id: PUB-001
+    title: Agile Worked — Until the Systems Did Not
+    date: 2026-01-09
+    author: Scott Gemmell
+    canonical_url: null
+    status: permalink_pending
+    summary: Systems engineering and the limits of process.
+    subjects: [systems-engineering, process, assurance]
+    related_work: [engineering-assurance]
+  - id: PUB-002
+    title: Humanoids or Purpose-Built Autonomy? The Coming Fork in Enterprise Automation
+    date: 2025-10-30
+    author: Scott Gemmell
+    canonical_url: null
+    status: permalink_pending
+    summary: Designing autonomy around the work it needs to perform.
+    subjects: [autonomy, enterprise-architecture, agent-governance]
+    related_work: [enterprise-intelligence, engineering-assurance]
+  - id: PUB-003
+    title: The Fascinating World of Moth Vision
+    date: 2023-04-13
+    author: Scott Gemmell
+    canonical_url: null
+    status: permalink_pending
+    summary: Biological vision as a source of engineering inspiration.
+    subjects: [perception, machine-vision]
+    related_work: [industrial-vision]
+  - id: PUB-004
+    title: From Autonomous Vehicles to Road Maintenance
+    date: 2023-02-18
+    author: Scott Gemmell
+    canonical_url: null
+    status: permalink_pending
+    summary: Applying edge and cloud intelligence to public infrastructure.
+    subjects: [industrial-ai, edge-computing, infrastructure]
+    related_work: [industrial-vision, fleet-intelligence]
+  - id: PUB-005
+    title: Unlocking the potential of AI smart cameras
+    date: 2023-02-17
+    author: Scott Gemmell
+    canonical_url: null
+    status: permalink_pending
+    summary: The engineering and commercial potential of intelligent cameras.
+    subjects: [machine-vision, edge-ai, embedded-systems]
+    related_work: [industrial-vision, embedded-engineering]

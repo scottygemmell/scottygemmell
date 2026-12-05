@@ -1,0 +1,147 @@
+achievements:
+  - id: ACH-001
+    title: Industrial machine vision public launch
+    period: 2016
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: >-
+      Industrial vision technology for heavy vehicles was publicly launched and
+      covered by independent Australian industry publications.
+    evidence:
+      - source_id: SRC-002
+        classification: independently_documented
+      - source_id: SRC-003
+        classification: independently_documented
+      - source_id: SRC-001
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The commencement date, J.J. Richards partnership, fleet size and field
+      installation count are not claimed here; those require independent source
+      recovery. Automated access to both independent articles returns HTTP 403,
+      so they are recorded as browser-verification items.
+
+  - id: ACH-002
+    title: Multi-camera industrial awareness
+    period: current public catalogue
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: >-
+      The public product catalogue describes cometMX-360 multi-camera awareness
+      using cometMX-180 cameras and cometMX-6R vision servers, with operator
+      interfaces and offboard integration APIs.
+    evidence:
+      - source_id: SRC-001
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      This records the public product description, not an independently audited
+      deployment count or a performance qualification.
+
+  - id: ACH-003
+    title: Public evidence for resilient video transport
+    period: 2026
+    organisation: RustySockets / Patinas
+    contribution: Founder and systems architecture
+    outcome: >-
+      Patinas publishes a claim-evidence table covering controlled network
+      impairment results, a real CometMX-180A camera bench test and a documented
+      acceptance failure that was corrected and re-verified.
+    evidence:
+      - source_id: SRC-005
+        classification: engineering_verified
+      - source_id: SRC-006
+        classification: engineering_verified
+      - source_id: SRC-004
+        classification: publicly_demonstrated
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The published figures are laboratory results under named conditions. They
+      are not an availability guarantee, a customer deployment or a universal
+      network claim.
+
+  - id: ACH-004
+    title: Governed organisational knowledge
+    period: 2026
+    organisation: Refactories
+    contribution: Architecture and product direction
+    outcome: >-
+      Refactories publicly describes a knowledge-graph platform that connects
+      records, policy, execution and provenance, with an authenticated
+      application and a public platform description.
+    evidence:
+      - source_id: SRC-007
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The public site describes the platform model. It does not establish a
+      certified integration with Black Moth or RustySockets, a customer
+      deployment count or a formal brand manual.
+
+  - id: ACH-005
+    title: Claim-governed engineering assurance
+    period: 2026
+    organisation: RustySockets / Patinas
+    contribution: Engineering governance
+    outcome: >-
+      Every published Patinas figure is paired with a claim ID, a measurement
+      condition and a stated limit. A failed acceptance result remains in the
+      public record and is linked to its correction.
+    evidence:
+      - source_id: SRC-005
+        classification: engineering_verified
+      - source_id: SRC-006
+        classification: engineering_verified
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      This is a documentation and assurance practice, not an external
+      certification or accreditation.
+
+  - id: ACH-006
+    title: J.J. Richards & Sons partnership
+    period: 2014
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: Reported partnership with a municipal waste-fleet operator.
+    evidence: []
+    publication_status: draft
+    last_verified: null
+    blocker: Independent source not yet recovered; do not publish until verified.
+
+  - id: ACH-007
+    title: topVIEW surround-vision announcement
+    period: 2016-06
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: Reported surround-vision functionality announcement.
+    evidence: []
+    publication_status: draft
+    last_verified: null
+    blocker: Primary announcement source not yet recovered; do not publish until verified.
+
+  - id: ACH-008
+    title: SRXGlobal electronics manufacturing agreement
+    period: 2016-08
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: Reported strategic electronics manufacturing agreement.
+    evidence: []
+    publication_status: draft
+    last_verified: null
+    blocker: Primary announcement source not yet recovered; do not publish until verified.
+
+  - id: ACH-009
+    title: Mining-industry coverage of Black Moth architecture
+    period: 2018
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    outcome: Reported mining-industry coverage of the industrial vision architecture.
+    evidence: []
+    publication_status: draft
+    last_verified: null
+    blocker: Source not yet recovered; do not publish until verified.

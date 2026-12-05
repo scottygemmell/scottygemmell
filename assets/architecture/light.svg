@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Systems Atlas</title>
+  <desc id="desc">Conceptual engineering systems atlas, not a deployed topology. Three independent planes represent physical intelligence, dependable infrastructure, and knowledge and governance. Black Moth perception is shown with an industrial machine, rugged cameras and operator awareness. RustySockets infrastructure is shown with edge compute, redundant paths, media segments and ordered events. Refactories knowledge and governance is shown with a semantic graph, coordinated agents and an authority gate. A graphite rail spans all three planes to represent the personal engineering scope. Relationships are conceptual capabilities, not claimed integrations.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F7F4EE"/><stop offset="1" stop-color="#EDE7DC"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#73818A"/><stop offset="1" stop-color="#313D46"/></linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0A77B"/><stop offset="1" stop-color="#A53F1B"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8B8174" stroke-opacity=".075"/></pattern>
+    <style>
+      text{font-family:Inter,'Segoe UI',Arial,sans-serif} .name{font-size:33px;font-weight:700;letter-spacing:-.8px} .label{font-size:28px;font-weight:500;fill:#E1E7EB} .small{font-size:24px;fill:#33414D} .line{fill:none;stroke:#AABBC5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round} .graph{fill:#27343E;stroke:#B4C6D0;stroke-width:2.5} .green{stroke:#62BD19;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round} .data{stroke:#79C7B9;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round} .cu{stroke:#E9743E;stroke-width:2.5;fill:#302822;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="798" height="718" rx="20" fill="url(#bg)" stroke="#B9B0A2" stroke-width="2"/>
+  <rect x="12" y="12" width="776" height="696" rx="12" fill="url(#grid)"/>
+  <!-- Three independent conceptual planes. No arrows claim a deployed integration. -->
+  <!-- Governance / intelligence / knowledge -->
+  <g>
+    <path d="M48 159 227 83 453 170 274 246Z" fill="#22303A" stroke="#566B77" stroke-width="2"/>
+    <path d="M48 159 274 246 274 258 48 171Z" fill="#101A21" stroke="#566B77" stroke-width="1.4"/>
+    <path d="M274 246 453 170 453 182 274 258Z" fill="#17242C" stroke="#566B77" stroke-width="1.4"/>
+    <!-- semantic graph, differentiated subjects -->
+    <g class="line"><path d="M93 164 146 138 198 178 141 207 93 164 198 178 236 130 146 138 141 207 236 130"/><path d="M198 178 241 199 274 168 236 130"/></g>
+    <g class="graph"><circle cx="93" cy="164" r="11"/><circle cx="146" cy="138" r="13"/><circle cx="198" cy="178" r="16"/><circle cx="141" cy="207" r="10"/><circle cx="236" cy="130" r="10"/><circle cx="241" cy="199" r="8"/><circle cx="274" cy="168" r="11"/></g>
+    <circle cx="198" cy="178" r="7" fill="#DDE6EB"/>
+    <!-- agent coordination on graph -->
+    <g transform="translate(244 81)">
+      <path d="M0 25 30 9 61 25 30 41Z M30 41V68 M0 25V51L30 68 61 51V25" fill="#33434E" stroke="#B4C6D0" stroke-width="2"/>
+      <circle cx="30" cy="25" r="6" fill="#62BD1F"/>
+      <path d="M30 68 66 85 101 65" class="line" stroke-dasharray="4 5"/>
+      <path d="M90 13 112 2 134 13 112 25Z M90 13V36L112 48 134 36V13M112 25V48" fill="#33434E" stroke="#B4C6D0" stroke-width="2"/>
+      <path d="M112 48V55" class="line"/>
+    </g>
+    <!-- explicit policy gate, trace -->
+    <g transform="translate(345 145)">
+      <path d="M-38 24 0 42 54 17" class="line" stroke-dasharray="5 6"/>
+      <path d="M0 7 26 -6 48 5 22 18Z M0 7V36L22 48 48 35V5M22 18V48" fill="#18252C" stroke="#B4C6D0" stroke-width="2.5"/>
+      <path d="m7 22 9 10 19-22" stroke="#8DD94D" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M456 178H475" stroke="#9AACB7" stroke-width="2"/>
+    <text x="492" y="142" class="name" fill="#DDE6EB">Refactories<tspan fill="#62BD1F">.</tspan></text>
+    <text x="492" y="181" class="label">Knowledge</text>
+    <text x="492" y="214" class="label">Intelligence</text>
+    <text x="492" y="247" class="label">Governance</text>
+  </g>
+  <!-- Edge infrastructure: redundant routes, event replay and media segments. -->
+  <g transform="translate(0 203)">
+    <path d="M48 159 227 83 453 170 274 246Z" fill="#2C2520" stroke="#8F4A28" stroke-width="2"/>
+    <path d="M48 159 274 246 274 258 48 171Z" fill="#1A1512" stroke="#8F4A28" stroke-width="1.4"/>
+    <path d="M274 246 453 170 453 182 274 258Z" fill="#241C17" stroke="#8F4A28" stroke-width="1.4"/>
+    <!-- dual data paths -->
+    <path d="M119 170 206 122 296 157 359 124 M119 183 195 213 296 175 359 144" class="data" stroke-dasharray="7 5"/>
+    <circle cx="206" cy="122" r="5" fill="#79C7B9"/><circle cx="195" cy="213" r="5" fill="#79C7B9"/>
+    <!-- edge compute module, fins, connectors -->
+    <g transform="translate(79 110)">
+      <path d="M0 34 54 8 109 30 55 57Z M0 34V66L55 90 109 62V30M55 57V90" class="cu"/>
+      <path d="M12 29 67 51 M24 23 80 45 M36 17 92 39 M48 11 104 33" stroke="#F0A77B" stroke-width="3"/>
+      <path d="M14 52 35 61V70L14 61Z" fill="#151515" stroke="#F0A77B"/>
+      <circle cx="71" cy="67" r="3" fill="#79C7B9"/><circle cx="83" cy="61" r="3" fill="#79C7B9"/>
+    </g>
+    <!-- recording, cluster-aligned segments -->
+    <g transform="translate(305 84)">
+      <path d="M0 29 40 10 94 31 53 51Z M0 29V67L53 89 94 69V31M53 51V89" class="cu"/>
+      <path d="M11 43 43 56 M11 53 43 66 M11 63 43 76" stroke="#F0A77B" stroke-width="3"/>
+      <circle cx="67" cy="57" r="3" fill="#79C7B9"/><circle cx="77" cy="52" r="3" fill="#79C7B9"/>
+      <path d="M20 22 32 27 46 20 34 15Z M37 29 49 34 63 27 51 22Z M54 36 66 41 80 34 68 29Z" fill="#F0A77B"/>
+    </g>
+    <!-- ordered events on an independent stream -->
+    <g transform="translate(220 164)">
+      <path d="M0 23 22 12 44 21 22 32Z M0 23V37L22 46 44 35V21M22 32V46" class="cu"/>
+      <path d="M43 40 65 29 87 38 65 49Z M43 40V54L65 63 87 52V38M65 49V63" class="cu"/>
+      <path d="M85 57 107 46 129 55 107 66Z M85 57V71L107 80 129 69V55M107 66V80" class="cu"/>
+      <path d="M15 5 Q70 -17 117 36 M108 29 117 36 117 26" class="data"/>
+    </g>
+    <path d="M456 178H475" stroke="#E9743E" stroke-width="2"/>
+    <text x="492" y="151" class="name" fill="#F0A77B">RustySockets</text>
+    <text x="492" y="190" class="label">Connect</text>
+    <text x="492" y="223" class="label">Preserve data</text>
+  </g>
+  <!-- Physical-world perception: industrial machine, camera fields and edge display. -->
+  <g transform="translate(0 409)">
+    <path d="M48 159 227 83 453 170 274 246Z" fill="#233127" stroke="#507448" stroke-width="2"/>
+    <path d="M48 159 274 246 274 258 48 171Z" fill="#101A15" stroke="#507448" stroke-width="1.4"/>
+    <path d="M274 246 453 170 453 182 274 258Z" fill="#19281D" stroke="#507448" stroke-width="1.4"/>
+    <!-- ground perception footprint, not a safety certification -->
+    <ellipse cx="207" cy="168" rx="123" ry="48" fill="#62BD19" fill-opacity=".06" stroke="#62BD19" stroke-opacity=".8" stroke-width="2" stroke-dasharray="7 5"/>
+    <path d="M155 137 61 131 104 190Z M194 112 258 84 303 120Z M220 143 359 177 266 210Z" fill="#62BD19" fill-opacity=".15" stroke="#62BD19" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <!-- tracked machine chassis, cab, articulated boom -->
+    <g transform="translate(108 87)">
+      <path d="M5 77 89 39 146 63 60 103Z" fill="#303C43" stroke="#99AAA9" stroke-width="2"/>
+      <path d="M5 77V100L60 123 146 84V63L60 103Z" fill="#151F24" stroke="#99AAA9" stroke-width="2"/>
+      <path d="M15 87 56 105V115L15 98Z M70 103 137 73V84L70 114Z" fill="#53615D" stroke="#86968B" stroke-width="1.5"/>
+      <path d="M31 52 76 32 117 49 71 70Z M31 52V80L71 97 117 76V49M71 70V97" fill="url(#metal)" stroke="#B0C0B9" stroke-width="2"/>
+      <path d="M45 10 78 -5 104 7 70 23Z M45 10V50L70 62 104 46V7M70 23V62" fill="#526365" stroke="#AFC3BA" stroke-width="2"/>
+      <path d="M49 16 65 24V49L49 42Z M75 25 98 15V43L75 54Z" fill="#1A3037" stroke="#8DADA4" stroke-width="1.5"/>
+      <path d="M100 49 128 7 148 5 174 48 197 68" fill="none" stroke="#AFC0B5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M100 49 128 7 148 5 174 48 197 68" fill="none" stroke="#596B62" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M194 64 210 68 214 85 198 94 184 85Z" fill="#394842" stroke="#AFC0B5" stroke-width="2"/>
+      <g fill="#172D20" stroke="#8DD94D" stroke-width="2"><rect x="43" y="4" width="14" height="10" rx="2"/><rect x="94" y="5" width="15" height="10" rx="2"/><rect x="28" y="63" width="14" height="10" rx="2"/><rect x="106" y="58" width="14" height="10" rx="2"/></g>
+      <g fill="#A8E47A"><circle cx="50" cy="9" r="3"/><circle cx="101" cy="10" r="3"/><circle cx="35" cy="68" r="3"/><circle cx="113" cy="63" r="3"/></g>
+    </g>
+    <!-- rugged vision computer and operator display, illustrative not product render -->
+    <g transform="translate(344 109)">
+      <path d="M0 40 33 25 74 41 41 56Z M0 40V61L41 78 74 62V41M41 56V78" fill="#22322B" stroke="#91A69A" stroke-width="2"/>
+      <path d="M10 37 50 53 M21 32 61 48" stroke="#62BD19" stroke-width="2"/>
+      <path d="M8 0 66 17V50L8 33Z" fill="#0D1816" stroke="#AFC0B5" stroke-width="2.5"/>
+      <path d="M14 8 60 22V42L14 28Z" fill="#223C2B" stroke="#62BD19" stroke-width="1.5"/>
+      <path d="M37 15V35 M16 19 58 32" stroke="#8DD94D" stroke-width="1.2"/>
+      <circle cx="37" cy="25" r="5" fill="none" stroke="#8DD94D"/>
+    </g>
+    <path d="M456 178H475" stroke="#62BD19" stroke-width="2"/>
+    <text x="492" y="151" class="name" fill="#8DD94D">Black Moth</text>
+    <text x="492" y="190" class="label">Perception</text>
+    <text x="492" y="223" class="label">Physical world</text>
+  </g>
+  <!-- Personal architectural scope; no name is repeated inside the atlas. -->
+  <path d="M18 92V668" stroke="#52606D" stroke-width="2" opacity=".72"/>
+  <circle cx="18" cy="170" r="4" fill="#52606D"/>
+  <circle cx="18" cy="374" r="4" fill="#52606D"/>
+  <circle cx="18" cy="580" r="4" fill="#52606D"/>
+  <text x="45" y="46" class="small" font-weight="700" letter-spacing="1.7">ENGINEERING SYSTEMS ATLAS</text>
+  <path d="M47 62H755" stroke="#B9B0A2" stroke-width="1"/>
+  <text x="45" y="696" class="small">Conceptual atlas · not a deployed topology</text>
+</svg>

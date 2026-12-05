@@ -1,0 +1,67 @@
+disciplines:
+  - id: governance
+    number: "05"
+    name: Governance
+    purpose: Ensure actions remain accountable
+    description: >-
+      Explicit authority, policy checks, provenance and audit around execution.
+    ecosystems: [refactories]
+    evidence: [SRC-007]
+  - id: intelligence
+    number: "04"
+    name: Intelligence
+    purpose: Understand, reason and coordinate
+    description: >-
+      Agent coordination, reasoning and decision support bounded by policy.
+    ecosystems: [refactories]
+    evidence: [SRC-007]
+  - id: knowledge
+    number: "03"
+    name: Knowledge
+    purpose: Represent what is known
+    description: >-
+      Semantic graphs, typed relationships, temporal state and organisational
+      records.
+    ecosystems: [refactories, rustysockets]
+    evidence: [SRC-007, SRC-008]
+  - id: infrastructure
+    number: "02"
+    name: Infrastructure
+    purpose: Move and preserve information
+    description: >-
+      Resilient transport, durable media, ordered events, edge computing and
+      recovery under impairment.
+    ecosystems: [rustysockets, black_moth]
+    evidence: [SRC-004, SRC-005, SRC-006, SRC-008]
+  - id: perception
+    number: "01"
+    name: Perception
+    purpose: Observe the physical world
+    description: >-
+      Rugged cameras, embedded vision computing, operator displays and
+      machine-centric awareness.
+    ecosystems: [black_moth]
+    evidence: [SRC-001, SRC-002, SRC-003]
+
+ecosystems:
+  - id: black_moth
+    name: Black Moth
+    role: Industrial perception
+    core: [perception]
+    contributing: [infrastructure]
+    public_url: https://www.blackmoth.com/systems
+    maturity: historical_commercial
+  - id: rustysockets
+    name: RustySockets
+    role: Dependable infrastructure
+    core: [infrastructure]
+    contributing: [knowledge]
+    public_url: https://rustysockets.io/patinas/
+    maturity: released_and_preview
+  - id: refactories
+    name: Refactories
+    role: Organisational knowledge and governed execution
+    core: [knowledge, intelligence, governance]
+    contributing: [infrastructure]
+    public_url: https://refactories.io
+    maturity: public_platform_description

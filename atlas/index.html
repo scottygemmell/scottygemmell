@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Systems Atlas — Scott Gemmell</title>
+<meta name="description" content="An accessible engineering systems atlas spanning industrial perception, dependable infrastructure, organisational knowledge and governed autonomy. Conceptual, not a deployed topology.">
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<a class="skip" href="#atlas-main">Skip to atlas</a>
+<header class="site-header">
+  <p class="eyebrow">Scott Gemmell · Engineering Systems Atlas</p>
+  <h1>Physical intelligence, dependable infrastructure, governed knowledge.</h1>
+  <p class="lede">A conceptual map of the engineering disciplines and public evidence behind the portfolio. It is not a deployed topology or a claim that the ecosystems are one integrated platform.</p>
+</header>
+
+<main id="atlas-main">
+  <nav class="modes" aria-label="Atlas view">
+    <h2 class="visually-hidden">Choose a view</h2>
+    <div id="mode-buttons" class="mode-buttons"></div>
+    <p id="mode-description" class="mode-description" aria-live="polite"></p>
+  </nav>
+
+  <div class="atlas-grid">
+    <figure class="atlas-figure">
+      <picture>
+        <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="../assets/architecture/dark.svg">
+        <source media="(min-width: 900px)" srcset="../assets/architecture/light.svg">
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/compact-dark.svg">
+        <img src="../assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
+      </picture>
+      <figcaption>Conceptual atlas · solid objects are engineering capabilities, not deployed interfaces.</figcaption>
+    </figure>
+
+    <section class="atlas-panel" aria-labelledby="node-list-heading">
+      <h2 id="node-list-heading">Inspect a capability</h2>
+      <ul id="node-list" class="node-list"></ul>
+      <noscript>
+        <p>JavaScript is not required to read the atlas description. The full accessible description is in <a href="../assets/architecture/accessible-description.md">accessible-description.md</a>.</p>
+      </noscript>
+    </section>
+
+    <section class="detail-panel" aria-labelledby="detail-heading" aria-live="polite">
+      <h2 id="detail-heading">Capability detail</h2>
+      <div id="detail"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>Conceptual map, not a deployed topology. <a href="https://github.com/scottygemmell/scottygemmell">Source and evidence</a> · <a href="../assets/architecture/accessible-description.md">Accessible description</a></p>
+</footer>
+<script src="atlas-data.js"></script>
+<script src="atlas.js"></script>
+</body>
+</html>
