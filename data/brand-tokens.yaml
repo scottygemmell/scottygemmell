@@ -1,0 +1,33 @@
+personal:
+  graphite: "#10161C"
+  carbon: "#0B1014"
+  titanium: "#C8D2D9"
+  white: "#F2F6F8"
+  muted: "#93A6B3"
+  grid: "#22303A"
+companies:
+  black_moth:
+    primary: "#62BD19"
+    light: "#8DD94D"
+    support: ["#111414", "#F2F6F8", "#8A9A8F"]
+    source: "Universe client/src/app/app.scss ($brand-primary); Black Moth Support runtimeManifest.ts accent_light"
+    status: verified_product_ui
+  rustysockets:
+    primary: "#E9743E"
+    deep_rust: "#C54B18"
+    dark_iron: "#211C19"
+    carbon: "#191715"
+    warm_ivory: "#FBF7EB"
+    transport: "#79C7B9"
+    source: "Patinas apps/patinas-site/static/marketing.css"
+    status: verified_product_ui
+  refactories:
+    primary: "#62BD1F"
+    neutral: "#A5BDDB"
+    silver: "#C0CCD4"
+    source: "Refactories Viewer src/index.css default --kg-accent"
+    status: verified_product_ui_green_formal_identity_pending
+typography:
+  family: "Inter, 'Segoe UI', Arial, sans-serif"
+  monospace: "ui-monospace, SFMono-Regular, Menlo, monospace"
+  mobile_minimum_px: 12

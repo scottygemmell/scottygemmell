@@ -1,0 +1,130 @@
+sources:
+  - id: SRC-001
+    title: Black Moth systems catalogue
+    url: https://www.blackmoth.com/systems
+    publisher: Black Moth
+    classification: self_reported
+    checked: 2026-12-05
+    access: http_200
+    notes: >-
+      Public product catalogue. Describes cometMX-360, cometMX-180 and
+      cometMX-6R. Product description, not an independent audit.
+  - id: SRC-002
+    title: Black Moth unveils vision system for heavy vehicles
+    url: https://www.tradetrucks.com.au/black-moth-unveils-vision-system-for-heavy-vehicles/
+    publisher: Trade Trucks
+    classification: independently_documented
+    checked: 2026-12-05
+    access: http_403_automated_request
+    notes: >-
+      Independent 2016 industry coverage. Automated request is blocked by the
+      publisher; verify in a browser before treating as current.
+  - id: SRC-003
+    title: Innovative blind spot prevention system assists heavy vehicle operators
+    url: https://roadsonline.com.au/innovative-blind-spot-prevention-system-assists-heavy-vehicle-operators/
+    publisher: Roads & Infrastructure Magazine
+    classification: independently_documented
+    checked: 2026-12-05
+    access: http_403_automated_request
+    notes: >-
+      Independent 2016 industry coverage. Automated request is blocked by the
+      publisher; verify in a browser before treating as current.
+  - id: SRC-004
+    title: Patinas public site
+    url: https://rustysockets.io/patinas/
+    publisher: RustySockets
+    classification: publicly_demonstrated
+    checked: 2026-12-05
+    access: http_200
+    notes: Public product and architecture description.
+  - id: SRC-005
+    title: Patinas public claim-evidence table
+    url: https://rustysockets.io/patinas/claims/
+    publisher: RustySockets
+    classification: engineering_verified
+    checked: 2026-12-05
+    access: http_200
+    notes: >-
+      Claim IDs, measured values, conditions and stated limits. Underlying
+      register is private; the public table is the approved projection.
+  - id: SRC-006
+    title: Patinas evidence summary
+    url: https://rustysockets.io/patinas/evidence/
+    publisher: RustySockets
+    classification: engineering_verified
+    checked: 2026-12-05
+    access: http_200
+    notes: >-
+      Public evidence summary, including the documented acceptance failure and
+      correction recorded as CL-2026-007.
+  - id: SRC-007
+    title: Refactories public platform description
+    url: https://refactories.io
+    publisher: Refactories
+    classification: self_reported
+    checked: 2026-12-05
+    access: http_200
+    notes: >-
+      Describes knowledge graph, governed execution, provenance, integration and
+      an authenticated application.
+  - id: SRC-008
+    title: Patinas public documentation
+    url: https://rustysockets.io/patinas/docs/
+    publisher: RustySockets
+    classification: publicly_demonstrated
+    checked: 2026-12-05
+    access: http_200
+    notes: Curated public documentation catalogue.
+  - id: SRC-009
+    title: Scott Gemmell LinkedIn profile
+    url: https://au.linkedin.com/in/scottjgemmell
+    publisher: LinkedIn
+    classification: self_reported
+    checked: 2026-12-05
+    access: http_200
+    notes: >-
+      Public profile. Individual article permalinks are not yet recovered and
+      must not be guessed.
+  - id: SRC-010
+    title: ORCID record linked from the live GitHub profile
+    url: https://orcid.org/0009-0008-6596-806X
+    publisher: ORCID
+    classification: self_reported
+    checked: 2026-12-05
+    access: not_independently_verified
+    notes: >-
+      The link appears on the live GitHub profile. The ORCID record itself has
+      not been independently reviewed; do not publish as a research identity
+      until verified.
+  - id: SRC-011
+    title: Live GitHub profile baseline
+    url: https://github.com/scottygemmell/scottygemmell
+    publisher: GitHub
+    classification: publicly_demonstrated
+    checked: 2026-12-05
+    access: http_200
+    notes: Baseline commit 0b02e2dd9df98056d63d64208585ef0222ad7d33.
+  - id: SRC-012
+    title: Refactories Viewer default accent
+    url: local:refactories-viewer/src/index.css
+    publisher: Refactories Viewer
+    classification: self_reported
+    checked: 2026-12-05
+    access: local_file_verified
+    notes: Default --kg-accent is #62bd1f. Formal marketing identity is pending.
+  - id: SRC-013
+    title: Patinas marketing stylesheet
+    url: local:patinas/apps/patinas-site/static/marketing.css
+    publisher: Patinas
+    classification: self_reported
+    checked: 2026-12-05
+    access: local_file_verified
+    notes: Copper, rust, iron, carbon, ivory and teal tokens verified.
+  - id: SRC-014
+    title: Black Moth Universe stylesheet
+    url: local:Universe/client/src/app/app.scss
+    publisher: Black Moth
+    classification: self_reported
+    checked: 2026-12-05
+    access: local_file_verified
+    notes: $brand-primary is #62BD19.

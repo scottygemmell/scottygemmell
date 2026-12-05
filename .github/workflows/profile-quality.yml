@@ -1,0 +1,44 @@
+name: Profile quality
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "data/**"
+      - "portfolio/**"
+      - "assets/**"
+      - "atlas/**"
+      - "scripts/**"
+      - ".github/workflows/profile-quality.yml"
+  push:
+    branches: [main]
+  schedule:
+    - cron: "25 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Verify deterministic README generation
+        run: python scripts/build_readme.py --check
+      - name: Verify deterministic architecture assets
+        run: python scripts/build_assets.py --check
+      - name: Verify deterministic atlas data
+        run: python scripts/build_atlas.py --check
+      - name: Validate registry, claims, links and accessibility
+        run: python scripts/validate_registry.py
+      - name: Check common secret material
+        run: python scripts/check_secrets.py
+      - name: Probe external destinations
+        run: python scripts/validate_registry.py --links
