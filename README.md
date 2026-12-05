@@ -29,7 +29,12 @@ A conceptual map of the engineering territory, not a claim that the three ecosys
 
 ## Engineering history
 
-The industrial chronology runs from the 2012 J.J. Richards operational vision engagement through the 2016 public launch, topVIEW surround vision and the SRXGlobal manufacturing agreement to the 2018 and 2022 mining architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/chronology-dark.svg">
+  <img src="assets/architecture/chronology-light.svg" alt="Illustrated industrial engineering chronology from 2012 to 2022.">
+</picture>
+
+The industrial chronology runs from the 2012 J.J. Richards operational vision engagement through the 2016 public launch, topVIEW surround vision and the SRXGlobal manufacturing agreement to the 2018 and 2022 mining architecture features. [Read the evidence-backed engineering history](portfolio/industrial-engineering-history.md) or the [accessible chronology description](assets/architecture/chronology-description.md).
 
 ## Current engineering
 

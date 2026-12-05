@@ -167,6 +167,28 @@ class NegativeControlTests(unittest.TestCase):
         result = self.run_script("verify_release_manifest.py")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_chronology_unknown_evidence_is_rejected(self):
+        def mutate(data):
+            data["milestones"][0]["evidence"] = ["SRC-999"]
+        self.mutate_yaml("chronology.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_chronology_classification_mismatch_is_rejected(self):
+        def mutate(data):
+            data["milestones"][0]["classification"] = "independently_documented"
+        self.mutate_yaml("chronology.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_modified_chronology_asset_is_rejected(self):
+        path = self.tmp / "assets" / "architecture" / "chronology-light.svg"
+        path.write_text(path.read_text().replace("</svg>", "<!-- edited --></svg>"))
+        self.assertNotEqual(self.run_script("build_chronology.py", "--check").returncode, 0)
+
+    def test_low_contrast_chronology_is_rejected(self):
+        path = self.tmp / "assets" / "architecture" / "chronology-light.svg"
+        path.write_text(path.read_text().replace("#1C4A0A", "#8DD94D"))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

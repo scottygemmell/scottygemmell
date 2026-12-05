@@ -4,6 +4,11 @@ files:
 - Makefile
 - README.md
 - assets/architecture/accessible-description.md
+- assets/architecture/chronology-dark.svg
+- assets/architecture/chronology-description.md
+- assets/architecture/chronology-desktop-dark.svg
+- assets/architecture/chronology-desktop-light.svg
+- assets/architecture/chronology-light.svg
 - assets/architecture/compact-dark.svg
 - assets/architecture/compact-light.svg
 - assets/architecture/dark.svg
@@ -19,6 +24,7 @@ files:
 - data/atlas.yaml
 - data/brand-tokens.yaml
 - data/capabilities.yaml
+- data/chronology.yaml
 - data/identity.yaml
 - data/projects.yaml
 - data/public-files.yaml
@@ -34,6 +40,7 @@ files:
 - docs/v6/corrections.md
 - docs/v7/acceptance.md
 - docs/v7/corrections.md
+- docs/v8/chronology.md
 - portfolio/README.md
 - portfolio/engineering-assurance.md
 - portfolio/enterprise-intelligence.md
@@ -45,6 +52,7 @@ files:
 - requirements.txt
 - scripts/build_assets.py
 - scripts/build_atlas.py
+- scripts/build_chronology.py
 - scripts/build_public_files.py
 - scripts/build_readme.py
 - scripts/build_release_manifest.py
