@@ -3,6 +3,7 @@ achievements:
     title: Industrial machine vision public launch
     period: 2016
     organisation: Black Moth
+    claim_type: commercial_launch
     contribution: Founder and technology leadership
     contribution_categories: [origination, architecture, commercialisation, leadership]
     readme_text: >-
@@ -17,20 +18,26 @@ achievements:
     evidence:
       - source_id: SRC-002
         classification: independently_documented
+        applicability: public_record
       - source_id: SRC-003
         classification: independently_documented
+        applicability: public_record
       - source_id: SRC-001
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
       The public launch is established by independent coverage. Installation
-      counts and customer deployment figures are not claimed here.
+      counts and customer deployment figures are not claimed here. The two
+      independent articles reject automated requests with HTTP 403, so their
+      content requires browser verification.
 
   - id: ACH-002
     title: Multi-camera industrial awareness
     period: current public catalogue
     organisation: Black Moth
+    claim_type: product_capability
     contribution: Founder and technology leadership
     contribution_categories: [architecture, leadership]
     outcome: >-
@@ -40,6 +47,7 @@ achievements:
     evidence:
       - source_id: SRC-001
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -50,6 +58,7 @@ achievements:
     title: J.J. Richards operational vision engagement
     period: 2012
     organisation: Black Moth
+    claim_type: historical_engagement
     contribution: Founder and technology leadership
     contribution_categories: [origination, architecture, commercialisation]
     outcome: >-
@@ -58,6 +67,7 @@ achievements:
     evidence:
       - source_id: SRC-015
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -69,6 +79,7 @@ achievements:
     title: J.J. Richards industry partnership
     period: 2014
     organisation: Black Moth
+    claim_type: partnership
     contribution: Founder and technology leadership
     contribution_categories: [commercialisation, leadership]
     outcome: >-
@@ -77,6 +88,7 @@ achievements:
     evidence:
       - source_id: SRC-015
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -87,6 +99,7 @@ achievements:
     title: topVIEW surround-vision feature
     period: 2016-06-28
     organisation: Black Moth
+    claim_type: product_capability
     contribution: Founder and technology leadership
     contribution_categories: [architecture, engineering, commercialisation]
     outcome: >-
@@ -96,6 +109,7 @@ achievements:
     evidence:
       - source_id: SRC-016
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -106,6 +120,7 @@ achievements:
     title: SRXGlobal manufacturing agreement
     period: 2016-08-02
     organisation: Black Moth
+    claim_type: manufacturing_agreement
     contribution: Founder and CEO
     contribution_categories: [commercialisation, leadership]
     outcome: >-
@@ -115,6 +130,7 @@ achievements:
     evidence:
       - source_id: SRC-017
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -125,6 +141,7 @@ achievements:
     title: Mining-industry architecture feature
     period: 2018-11
     organisation: Black Moth
+    claim_type: architecture_description
     contribution: Founder and technology leadership
     contribution_categories: [architecture, commercialisation, leadership]
     outcome: >-
@@ -133,6 +150,7 @@ achievements:
     evidence:
       - source_id: SRC-015
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -143,6 +161,7 @@ achievements:
     title: cometMX generation architecture
     period: 2022-01
     organisation: Black Moth
+    claim_type: product_capability
     contribution: Founder and technology leadership
     contribution_categories: [architecture, engineering, commercialisation]
     outcome: >-
@@ -152,6 +171,7 @@ achievements:
     evidence:
       - source_id: SRC-018
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -162,6 +182,7 @@ achievements:
     title: Public evidence for resilient video transport
     period: 2026
     organisation: RustySockets / Patinas
+    claim_type: engineering_capability
     contribution: Founder and systems architecture
     contribution_categories: [origination, architecture, engineering, leadership]
     readme_text: >-
@@ -177,10 +198,13 @@ achievements:
     evidence:
       - source_id: SRC-005
         classification: engineering_verified
+        applicability: laboratory
       - source_id: SRC-006
         classification: engineering_verified
+        applicability: laboratory
       - source_id: SRC-004
-        classification: publicly_demonstrated
+        classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -192,6 +216,7 @@ achievements:
     title: Governed organisational knowledge
     period: 2026
     organisation: Refactories
+    claim_type: platform_description
     contribution: Architecture and product direction
     contribution_categories: [origination, architecture, leadership]
     readme_text: >-
@@ -206,6 +231,7 @@ achievements:
     evidence:
       - source_id: SRC-007
         classification: self_reported
+        applicability: public_record
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
@@ -217,6 +243,7 @@ achievements:
     title: Claim-governed engineering assurance
     period: 2026
     organisation: RustySockets / Patinas
+    claim_type: assurance_practice
     contribution: Engineering governance
     contribution_categories: [governance, research]
     outcome: >-
@@ -226,8 +253,10 @@ achievements:
     evidence:
       - source_id: SRC-005
         classification: engineering_verified
+        applicability: laboratory
       - source_id: SRC-006
         classification: engineering_verified
+        applicability: laboratory
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-

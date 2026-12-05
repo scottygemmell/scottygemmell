@@ -59,7 +59,7 @@ def main() -> None:
     lines.append(
         "A conceptual map of the engineering territory, not a claim that the three "
         "ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) "
-        "or read the [accessible description](assets/architecture/accessible-description.md)."
+        "to inspect individual components, or read the [accessible description](assets/architecture/accessible-description.md)."
     )
     lines.append("")
     lines.append("## Selected achievements")

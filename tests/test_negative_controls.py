@@ -95,8 +95,8 @@ class NegativeControlTests(unittest.TestCase):
 
     def test_manifest_without_execution_is_rejected(self):
         (self.tmp / "release-manifest.json").write_text(json.dumps({
-            "manifest_version": 2,
-            "release": "v6-professional-presence",
+            "manifest_version": 3,
+            "release": "v7-demonstrated-authority",
             "baseline_commit": "0b02e2dd9df98056d63d64208585ef0222ad7d33",
             "content_commit": None,
             "branch": "test",
@@ -108,6 +108,64 @@ class NegativeControlTests(unittest.TestCase):
             "files": {},
         }))
         self.assertNotEqual(self.run_script("verify_release_manifest.py").returncode, 0)
+
+    def test_unlisted_root_file_is_rejected(self):
+        (self.tmp / "notes.md").write_text("# Notes\n")
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_unlisted_file_outside_portfolio_is_rejected(self):
+        (self.tmp / "docs" / "secret.md").write_text("# Secret\n")
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_evidence_classification_mismatch_is_rejected(self):
+        def mutate(data):
+            data["achievements"][0]["evidence"][0]["classification"] = "engineering_verified"
+        self.mutate_yaml("achievements.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_missing_applicability_is_rejected(self):
+        def mutate(data):
+            del data["achievements"][0]["evidence"][0]["applicability"]
+        self.mutate_yaml("achievements.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_claim_type_without_supporting_evidence_is_rejected(self):
+        def mutate(data):
+            data["achievements"][1]["claim_type"] = "manufacturing_agreement"
+        self.mutate_yaml("achievements.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_unknown_atlas_relationship_is_rejected_by_registry(self):
+        path = self.tmp / "atlas" / "atlas-data.js"
+        data = json.loads(path.read_text().removeprefix("window.ATLAS_DATA = ").rstrip(";\n"))
+        data["nodes"][0]["relationships"][0]["target"] = "missing.node"
+        path.write_text("window.ATLAS_DATA = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n")
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_unknown_hotspot_node_is_rejected(self):
+        path = self.tmp / "atlas" / "index.html"
+        html = path.read_text()
+        path.write_text(html.replace('data-node="bm.perception"', 'data-node="missing.node"', 1))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_manifest_with_unexpected_extra_file_is_rejected(self):
+        (self.tmp / "extra-note.txt").write_text("extra\n")
+        result = self.run_script("verify_release_manifest.py")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("unlisted in manifest", result.stdout + result.stderr)
+
+    def test_manifest_missing_file_is_rejected(self):
+        path = self.tmp / "release-manifest.json"
+        manifest = json.loads(path.read_text())
+        manifest["files"].pop("README.md", None)
+        path.write_text(json.dumps(manifest, indent=2))
+        result = self.run_script("verify_release_manifest.py")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("unlisted in manifest", result.stdout + result.stderr)
+
+    def test_current_manifest_verifies(self):
+        result = self.run_script("verify_release_manifest.py")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
 
 if __name__ == "__main__":

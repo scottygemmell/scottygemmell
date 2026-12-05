@@ -7,24 +7,41 @@
   const modeDescription = document.getElementById("mode-description");
   const nodeList = document.getElementById("node-list");
   const detail = document.getElementById("detail");
+  const hotspots = Array.from(document.querySelectorAll(".atlas-hotspot"));
   const nodesById = new Map(data.nodes.map((node) => [node.id, node]));
   let activeMode = data.modes[0] ? data.modes[0].id : null;
   let activeNode = null;
 
-  function nodeLabel(node) {
-    return node.name + " — " + node.ecosystem;
+  function visibleIds() {
+    const ids = data.mode_nodes[activeMode];
+    return new Set(ids && ids.length ? ids : data.nodes.map((node) => node.id));
+  }
+
+  function describe(node) {
+    return node.name + " — " + node.ecosystem + ". " + node.description;
+  }
+
+  function syncHotspots() {
+    const ids = visibleIds();
+    for (const hotspot of hotspots) {
+      const inMode = ids.has(hotspot.dataset.node);
+      hotspot.hidden = !inMode;
+      hotspot.disabled = !inMode;
+      hotspot.tabIndex = inMode ? 0 : -1;
+      hotspot.setAttribute("aria-hidden", String(!inMode));
+      hotspot.setAttribute("aria-pressed", String(hotspot.dataset.node === activeNode));
+    }
   }
 
   function selectNode(id) {
     const node = nodesById.get(id);
     if (!node) return;
+    if (!visibleIds().has(id)) return;
     activeNode = id;
     for (const button of nodeList.querySelectorAll("button")) {
       button.setAttribute("aria-pressed", String(button.dataset.node === id));
     }
-    for (const hotspot of document.querySelectorAll(".atlas-hotspot")) {
-      hotspot.setAttribute("aria-pressed", String(hotspot.dataset.node === id));
-    }
+    syncHotspots();
     renderDetail(node);
   }
 
@@ -32,10 +49,11 @@
     const source = data.source_index && data.source_index[id];
     if (!source) return `<span class="tag">${escapeHtml(id)}</span>`;
     const label = `${id} · ${source.title}`;
+    const description = source.evidence_type + " · " + source.verification;
     if (source.url && source.url.startsWith("https://")) {
-      return `<a class="tag" href="${escapeAttr(source.url)}" title="${escapeAttr(source.evidence_type + " · " + source.verification)}">${escapeHtml(label)}</a>`;
+      return `<a class="tag" href="${escapeAttr(source.url)}" title="${escapeAttr(description)}">${escapeHtml(label)}</a>`;
     }
-    return `<span class="tag" title="${escapeAttr(source.evidence_type + " · " + source.verification)}">${escapeHtml(label)}</span>`;
+    return `<span class="tag" title="${escapeAttr(description)}">${escapeHtml(label)}</span>`;
   }
 
   function renderDetail(node) {
@@ -69,11 +87,10 @@
   }
 
   function renderNodes() {
-    const ids = data.mode_nodes[activeMode] || data.nodes.map((node) => node.id);
+    const ids = Array.from(visibleIds()).filter((id) => nodesById.has(id));
     nodeList.innerHTML = "";
     for (const id of ids) {
       const node = nodesById.get(id);
-      if (!node) continue;
       const item = document.createElement("li");
       const button = document.createElement("button");
       button.type = "button";
@@ -94,8 +111,13 @@
       item.appendChild(button);
       nodeList.appendChild(item);
     }
-    const first = ids.find((id) => nodesById.has(id));
-    if (first) selectNode(first);
+    activeNode = null;
+    if (ids.length) {
+      selectNode(ids[0]);
+    } else {
+      syncHotspots();
+      detail.innerHTML = "<p>No capability is available in this view.</p>";
+    }
   }
 
   function renderModes() {
@@ -104,14 +126,16 @@
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = mode.label;
+      button.dataset.mode = mode.id;
       button.setAttribute("aria-pressed", String(mode.id === activeMode));
       button.addEventListener("click", () => {
         activeMode = mode.id;
         activeNode = null;
         for (const other of modeButtons.querySelectorAll("button")) {
-          other.setAttribute("aria-pressed", String(other === button));
+          other.setAttribute("aria-pressed", String(other.dataset.mode === activeMode));
         }
         modeDescription.textContent = mode.description;
+        syncHotspots();
         renderNodes();
       });
       modeButtons.appendChild(button);
@@ -130,9 +154,14 @@
     return escapeHtml(value);
   }
 
-  renderModes();
-  renderNodes();
-  for (const hotspot of document.querySelectorAll(".atlas-hotspot")) {
+  for (const hotspot of hotspots) {
+    const node = nodesById.get(hotspot.dataset.node);
+    if (!node) continue;
+    hotspot.title = describe(node);
+    hotspot.setAttribute("aria-label", "Inspect " + describe(node));
     hotspot.addEventListener("click", () => selectNode(hotspot.dataset.node));
   }
+
+  renderModes();
+  renderNodes();
 })();

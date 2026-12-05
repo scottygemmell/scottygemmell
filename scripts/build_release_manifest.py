@@ -18,6 +18,7 @@ ROOT = Path(os.environ.get("PROFILE_ROOT", Path(__file__).resolve().parents[1]))
 SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv"}
 BASELINE = "0b02e2dd9df98056d63d64208585ef0222ad7d33"
 COMMANDS = [
+    ("Public file manifest", [sys.executable, "scripts/build_public_files.py", "--check"]),
     ("README reproducibility", [sys.executable, "scripts/build_readme.py", "--check"]),
     ("Asset reproducibility", [sys.executable, "scripts/build_assets.py", "--check"]),
     ("Atlas reproducibility", [sys.executable, "scripts/build_atlas.py", "--check"]),
@@ -74,8 +75,8 @@ def main() -> None:
         pyyaml_version = "unknown"
 
     manifest = {
-        "manifest_version": 2,
-        "release": "v6-professional-presence",
+        "manifest_version": 3,
+        "release": "v7-demonstrated-authority",
         "baseline_commit": BASELINE,
         "content_commit": git("rev-parse", "HEAD"),
         "branch": git("rev-parse", "--abbrev-ref", "HEAD"),
@@ -91,13 +92,13 @@ def main() -> None:
             "commands": results,
         },
         "unresolved": [
-            "LinkedIn article permalinks not recovered",
             "Refactories formal marketing identity pending",
             "Black Moth formal brand manual pending",
             "Personal domain not selected",
             "Account biography, pins and LinkedIn require owner action",
             "Independent visual, accessibility and usability review pending",
             "Repository content licence not specified",
+            "Full browser rendering, contrast and assistive-technology tests pending",
         ],
         "files": files,
     }

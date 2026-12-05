@@ -43,7 +43,16 @@ The initial application is approximately 24 KB of HTML, CSS and JavaScript, excl
 
 ## Interaction
 
-The compact atlas image contains four keyboard-accessible hotspots: Black Moth, RustySockets, Refactories and personal scope. Selecting a hotspot opens the same accessible detail panel as the capability list. Evidence identifiers link to the public source records where a URL is available.
+The compact atlas image exposes eleven component-level hotspots: the three
+Black Moth capabilities, the four RustySockets capabilities (including the
+`preserved evidence` marker), the three Refactories capabilities and the personal
+architectural rail. Selecting a component opens the same accessible detail panel
+as the capability list.
+
+Hotspots are synchronised with the active view: components outside the selected
+mode are hidden and removed from the tab order, and the list, hotspot and detail
+selection stay consistent. Evidence identifiers link to the public source records
+where a URL is available.
 
 ## Scope
 
