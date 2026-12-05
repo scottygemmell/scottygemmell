@@ -1,0 +1,114 @@
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+SOURCE = Path(__file__).resolve().parents[1]
+
+
+class NegativeControlTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.root = Path(tempfile.mkdtemp(prefix="v6-negative-"))
+        cls.pristine = cls.root / "pristine"
+        shutil.copytree(
+            SOURCE,
+            cls.pristine,
+            ignore=shutil.ignore_patterns(".git", "__pycache__", ".venv", "node_modules"),
+        )
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.root, ignore_errors=True)
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(dir=self.root))
+        shutil.copytree(self.pristine, self.tmp, dirs_exist_ok=True)
+
+    def run_script(self, name, *args):
+        return subprocess.run(
+            [sys.executable, f"scripts/{name}", *args],
+            cwd=self.tmp,
+            env={**os.environ, "PROFILE_ROOT": str(self.tmp)},
+            capture_output=True,
+            text=True,
+        )
+
+    def mutate_yaml(self, name, mutate):
+        path = self.tmp / "data" / name
+        data = yaml.safe_load(path.read_text())
+        mutate(data)
+        path.write_text(yaml.safe_dump(data, sort_keys=False))
+
+    def test_duplicate_achievement_id_is_rejected(self):
+        self.mutate_yaml("achievements.yaml", lambda data: data["achievements"].append(dict(data["achievements"][0])))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_unapproved_achievement_is_rejected(self):
+        self.mutate_yaml("achievements.yaml", lambda data: data["achievements"][0].__setitem__("publication_status", "draft"))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_duplicate_source_id_is_rejected(self):
+        self.mutate_yaml("sources.yaml", lambda data: data["sources"].append(dict(data["sources"][0])))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_approval_without_verified_source_is_rejected(self):
+        def mutate(data):
+            data["achievements"][0]["evidence"] = [{"source_id": "SRC-002", "classification": "independently_documented"}]
+        self.mutate_yaml("achievements.yaml", mutate)
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_unapproved_portfolio_file_is_rejected(self):
+        (self.tmp / "portfolio" / "secret-draft.md").write_text("# Secret draft\n\nStatus: draft for review.\n")
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_broken_internal_link_is_rejected(self):
+        readme = self.tmp / "README.md"
+        readme.write_text(readme.read_text() + "\n[Missing](portfolio/missing.md)\n")
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_invalid_brand_colour_is_rejected(self):
+        self.mutate_yaml("brand-tokens.yaml", lambda data: data["personal"].__setitem__("graphite", "not-a-colour"))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_low_contrast_light_heading_is_rejected(self):
+        path = self.tmp / "assets" / "architecture" / "compact-light.svg"
+        path.write_text(path.read_text().replace("#1C4A0A", "#8DD94D"))
+        self.assertNotEqual(self.run_script("validate_registry.py").returncode, 0)
+
+    def test_modified_generated_readme_is_rejected(self):
+        readme = self.tmp / "README.md"
+        readme.write_text(readme.read_text() + "\nmanual edit\n")
+        self.assertNotEqual(self.run_script("build_readme.py", "--check").returncode, 0)
+
+    def test_unknown_atlas_relationship_is_rejected(self):
+        def mutate(data):
+            data["nodes"][0]["relationships"][0]["target"] = "missing.node"
+        self.mutate_yaml("atlas.yaml", mutate)
+        self.assertNotEqual(self.run_script("build_atlas.py", "--check").returncode, 0)
+
+    def test_manifest_without_execution_is_rejected(self):
+        (self.tmp / "release-manifest.json").write_text(json.dumps({
+            "manifest_version": 2,
+            "release": "v6-professional-presence",
+            "baseline_commit": "0b02e2dd9df98056d63d64208585ef0222ad7d33",
+            "content_commit": None,
+            "branch": "test",
+            "generated_at": "2026-12-05T00:00:00+00:00",
+            "ci_run_id": None,
+            "environment": {},
+            "validation": {"status": "passed", "commands": []},
+            "unresolved": [],
+            "files": {},
+        }))
+        self.assertNotEqual(self.run_script("verify_release_manifest.py").returncode, 0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -157,7 +157,7 @@ nodes:
     problem_solved: Complex systems fail at the boundaries between disciplines.
     maturity: Professional scope
     evidence_ids: [SRC-011]
-    public_documentation: portfolio/README.md
+    public_documentation: https://github.com/scottygemmell/scottygemmell/blob/main/portfolio/README.md
     relationships:
       - target: bm.perception
         type: spans

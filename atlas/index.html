@@ -24,13 +24,17 @@
 
   <div class="atlas-grid">
     <figure class="atlas-figure">
-      <picture>
-        <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="../assets/architecture/dark.svg">
-        <source media="(min-width: 900px)" srcset="../assets/architecture/light.svg">
-        <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/compact-dark.svg">
-        <img src="../assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
-      </picture>
-      <figcaption>Conceptual atlas · solid objects are engineering capabilities, not deployed interfaces.</figcaption>
+      <div class="atlas-map">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/compact-dark.svg">
+          <img src="../assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
+        </picture>
+        <button class="atlas-hotspot hotspot-bm" type="button" data-node="bm.perception" aria-label="Inspect Black Moth physical intelligence"></button>
+        <button class="atlas-hotspot hotspot-rs" type="button" data-node="rs.transport" aria-label="Inspect RustySockets dependable infrastructure"></button>
+        <button class="atlas-hotspot hotspot-rf" type="button" data-node="rf.knowledge" aria-label="Inspect Refactories knowledge and governance"></button>
+        <button class="atlas-hotspot hotspot-personal" type="button" data-node="personal.scope" aria-label="Inspect the personal architectural scope"></button>
+      </div>
+      <figcaption>Select a region of the atlas or use the list. Conceptual atlas · solid objects are engineering capabilities, not deployed interfaces. <a href="../assets/architecture/desktop.svg">Open the full desktop atlas</a>.</figcaption>
     </figure>
 
     <section class="atlas-panel" aria-labelledby="node-list-heading">

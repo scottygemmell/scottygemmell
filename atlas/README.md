@@ -31,15 +31,19 @@ python3 scripts/build_atlas.py --check
 
 ## Hosting
 
-GitHub Pages is **not enabled** for this repository yet. The application is in the repository and can be served locally. When Pages is approved, publish the repository root so the atlas is available at:
+GitHub Pages is enabled for this repository. The atlas is live at:
 
-`https://scottygemmell.github.io/scottygemmell/atlas/`
+<https://scottygemmell.github.io/scottygemmell/atlas/>
 
-Enabling Pages and selecting a personal domain are recorded as owner actions in `docs/v5/blockers.md`.
+The site root is <https://scottygemmell.github.io/scottygemmell/>. A personal domain has not yet been selected.
 
 ## Performance and accessibility status
 
-The initial application is approximately 22 KB of HTML, CSS and JavaScript, excluding the architecture SVG. No performance measurement has been claimed against the V5 targets. The static SVG and text fallback are available without JavaScript.
+The initial application is approximately 24 KB of HTML, CSS and JavaScript, excluding the architecture SVG. No performance measurement has been claimed against the V6 targets. The static SVG and text fallback are available without JavaScript. Browser interaction, contrast and assistive-technology tests on the hosted application remain outstanding.
+
+## Interaction
+
+The compact atlas image contains four keyboard-accessible hotspots: Black Moth, RustySockets, Refactories and personal scope. Selecting a hotspot opens the same accessible detail panel as the capability list. Evidence identifiers link to the public source records where a URL is available.
 
 ## Scope
 

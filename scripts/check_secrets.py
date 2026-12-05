@@ -2,10 +2,11 @@
 """Fail if common secret material is present in the public repository."""
 from __future__ import annotations
 
+import os
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get("PROFILE_ROOT", Path(__file__).resolve().parents[1]))
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv"}
 TEXT_SUFFIXES = {
     ".md", ".yaml", ".yml", ".json", ".js", ".css", ".html", ".py", ".txt",

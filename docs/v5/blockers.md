@@ -1,5 +1,7 @@
 # V5 blockers and unresolved dependencies
 
+> Superseded for current status by [`docs/v6/blockers.md`](../v6/blockers.md). This file records the V5-era blockers for traceability.
+
 These items require owner action, external information or approvals. They are recorded here rather than fabricated.
 
 ## Brand and identity

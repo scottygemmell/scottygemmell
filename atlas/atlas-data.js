@@ -247,7 +247,7 @@ window.ATLAS_DATA = {
       "evidence_ids": [
         "SRC-011"
       ],
-      "public_documentation": "portfolio/README.md",
+      "public_documentation": "https://github.com/scottygemmell/scottygemmell/blob/main/portfolio/README.md",
       "relationships": [
         {
           "target": "bm.perception",
@@ -312,5 +312,133 @@ window.ATLAS_DATA = {
       "rf.knowledge",
       "personal.scope"
     ]
+  },
+  "source_index": {
+    "SRC-001": {
+      "title": "Black Moth systems catalogue",
+      "url": "https://www.blackmoth.com/systems",
+      "provenance": "first_party",
+      "evidence_type": "product_documentation",
+      "verification": "content_verified"
+    },
+    "SRC-002": {
+      "title": "Black Moth unveils vision system for heavy vehicles",
+      "url": "https://www.tradetrucks.com.au/black-moth-unveils-vision-system-for-heavy-vehicles/",
+      "provenance": "independent",
+      "evidence_type": "independent_reporting",
+      "verification": "access_blocked"
+    },
+    "SRC-003": {
+      "title": "Innovative blind spot prevention system assists heavy vehicle operators",
+      "url": "https://roadsonline.com.au/innovative-blind-spot-prevention-system-assists-heavy-vehicle-operators/",
+      "provenance": "independent",
+      "evidence_type": "independent_reporting",
+      "verification": "access_blocked"
+    },
+    "SRC-004": {
+      "title": "Patinas public site",
+      "url": "https://rustysockets.io/patinas/",
+      "provenance": "first_party",
+      "evidence_type": "product_website",
+      "verification": "content_verified"
+    },
+    "SRC-005": {
+      "title": "Patinas public claim-evidence table",
+      "url": "https://rustysockets.io/patinas/claims/",
+      "provenance": "first_party",
+      "evidence_type": "engineering_evidence_summary",
+      "verification": "content_verified"
+    },
+    "SRC-006": {
+      "title": "Patinas evidence summary",
+      "url": "https://rustysockets.io/patinas/evidence/",
+      "provenance": "first_party",
+      "evidence_type": "engineering_evidence_summary",
+      "verification": "content_verified"
+    },
+    "SRC-007": {
+      "title": "Refactories public platform description",
+      "url": "https://refactories.io",
+      "provenance": "first_party",
+      "evidence_type": "product_website",
+      "verification": "content_verified"
+    },
+    "SRC-008": {
+      "title": "Patinas public documentation",
+      "url": "https://rustysockets.io/patinas/docs/",
+      "provenance": "first_party",
+      "evidence_type": "documentation",
+      "verification": "content_verified"
+    },
+    "SRC-009": {
+      "title": "Scott Gemmell LinkedIn profile",
+      "url": "https://au.linkedin.com/in/scottjgemmell",
+      "provenance": "first_party",
+      "evidence_type": "professional_profile",
+      "verification": "content_verified"
+    },
+    "SRC-010": {
+      "title": "ORCID record linked from the live GitHub profile",
+      "url": "https://orcid.org/0009-0008-6596-806X",
+      "provenance": "first_party",
+      "evidence_type": "research_identity",
+      "verification": "unverified"
+    },
+    "SRC-011": {
+      "title": "Live GitHub profile baseline",
+      "url": "https://github.com/scottygemmell/scottygemmell",
+      "provenance": "first_party",
+      "evidence_type": "repository",
+      "verification": "content_verified"
+    },
+    "SRC-012": {
+      "title": "Refactories Viewer default accent",
+      "url": "local:refactories-viewer/src/index.css",
+      "provenance": "first_party",
+      "evidence_type": "source_code",
+      "verification": "local_verified"
+    },
+    "SRC-013": {
+      "title": "Patinas marketing stylesheet",
+      "url": "local:patinas/apps/patinas-site/static/marketing.css",
+      "provenance": "first_party",
+      "evidence_type": "source_code",
+      "verification": "local_verified"
+    },
+    "SRC-014": {
+      "title": "Black Moth Universe stylesheet",
+      "url": "local:Universe/client/src/app/app.scss",
+      "provenance": "first_party",
+      "evidence_type": "source_code",
+      "verification": "local_verified"
+    },
+    "SRC-015": {
+      "title": "Black Moth company insight — mining",
+      "url": "https://mine.h5mag.com/mine_nov18/black_moth_company_insight",
+      "provenance": "first_party",
+      "evidence_type": "sponsored_industry_feature",
+      "verification": "content_verified"
+    },
+    "SRC-016": {
+      "title": "Black Moth releases topVIEW feature",
+      "url": "https://www.prlog.org/12569146-black-moth-releases-topview-feature.html",
+      "provenance": "first_party",
+      "evidence_type": "press_release",
+      "verification": "content_verified"
+    },
+    "SRC-017": {
+      "title": "Black Moth taps SRXGlobal for subcontract turnkey manufacturing",
+      "url": "https://iconnect007.com/article/99102/black-moth-taps-srxglobal-for-subcontract-turnkey-manufacturing/99105/design",
+      "provenance": "first_party",
+      "evidence_type": "trade_press_announcement",
+      "verification": "content_verified"
+    },
+    "SRC-018": {
+      "title": "Black Moth company insight — cometMX",
+      "url": "https://mine.nridigital.com/mine_jan22/black_moth_company_insight",
+      "provenance": "first_party",
+      "evidence_type": "sponsored_industry_feature",
+      "verification": "content_verified"
+    }
   }
 };

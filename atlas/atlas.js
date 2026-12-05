@@ -22,7 +22,20 @@
     for (const button of nodeList.querySelectorAll("button")) {
       button.setAttribute("aria-pressed", String(button.dataset.node === id));
     }
+    for (const hotspot of document.querySelectorAll(".atlas-hotspot")) {
+      hotspot.setAttribute("aria-pressed", String(hotspot.dataset.node === id));
+    }
     renderDetail(node);
+  }
+
+  function evidenceLink(id) {
+    const source = data.source_index && data.source_index[id];
+    if (!source) return `<span class="tag">${escapeHtml(id)}</span>`;
+    const label = `${id} · ${source.title}`;
+    if (source.url && source.url.startsWith("https://")) {
+      return `<a class="tag" href="${escapeAttr(source.url)}" title="${escapeAttr(source.evidence_type + " · " + source.verification)}">${escapeHtml(label)}</a>`;
+    }
+    return `<span class="tag" title="${escapeAttr(source.evidence_type + " · " + source.verification)}">${escapeHtml(label)}</span>`;
   }
 
   function renderDetail(node) {
@@ -33,7 +46,7 @@
       return `<li><strong>${escapeHtml(label)}</strong> — <span class="conceptual">${escapeHtml(relationship.type.replaceAll("_", " "))}</span>. ${escapeHtml(semantics)}</li>`;
     }).join("");
     const evidence = node.evidence_ids.length
-      ? `<p>${node.evidence_ids.map((id) => `<span class="tag">${escapeHtml(id)}</span>`).join("")}</p>`
+      ? `<p>${node.evidence_ids.map(evidenceLink).join("")}</p>`
       : "<p>No public evidence ID; this capability is described at an approved level of disclosure.</p>";
     const documentation = node.public_documentation
       ? `<p><a href="${escapeAttr(node.public_documentation)}">Public documentation</a></p>`
@@ -119,4 +132,7 @@
 
   renderModes();
   renderNodes();
+  for (const hotspot of document.querySelectorAll(".atlas-hotspot")) {
+    hotspot.addEventListener("click", () => selectNode(hotspot.dataset.node));
+  }
 })();

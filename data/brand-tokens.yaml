@@ -14,6 +14,7 @@ companies:
     status: verified_product_ui
   rustysockets:
     primary: "#E9743E"
+    light: "#F0A77B"
     deep_rust: "#C54B18"
     dark_iron: "#211C19"
     carbon: "#191715"

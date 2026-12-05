@@ -4,6 +4,13 @@ achievements:
     period: 2016
     organisation: Black Moth
     contribution: Founder and technology leadership
+    contribution_categories: [origination, architecture, commercialisation, leadership]
+    readme_text: >-
+      Took an Australian industrial vision platform from co-development and
+      field trialling into public launch, multi-camera surround vision and a
+      turnkey electronics manufacturing agreement.
+    readme_link: portfolio/industrial-engineering-history.md
+    readme_link_label: Engineering history
     outcome: >-
       Industrial vision technology for heavy vehicles was publicly launched and
       covered by independent Australian industry publications.
@@ -17,16 +24,15 @@ achievements:
     publication_status: approved
     last_verified: 2026-12-05
     limits: >-
-      The commencement date, J.J. Richards partnership, fleet size and field
-      installation count are not claimed here; those require independent source
-      recovery. Automated access to both independent articles returns HTTP 403,
-      so they are recorded as browser-verification items.
+      The public launch is established by independent coverage. Installation
+      counts and customer deployment figures are not claimed here.
 
   - id: ACH-002
     title: Multi-camera industrial awareness
     period: current public catalogue
     organisation: Black Moth
     contribution: Founder and technology leadership
+    contribution_categories: [architecture, leadership]
     outcome: >-
       The public product catalogue describes cometMX-360 multi-camera awareness
       using cometMX-180 cameras and cometMX-6R vision servers, with operator
@@ -41,10 +47,129 @@ achievements:
       deployment count or a performance qualification.
 
   - id: ACH-003
+    title: J.J. Richards operational vision engagement
+    period: 2012
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    contribution_categories: [origination, architecture, commercialisation]
+    outcome: >-
+      A waste-management operator sought a co-developed operational computer and
+      vision platform for its heavy-vehicle fleet; development work commenced.
+    evidence:
+      - source_id: SRC-015
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The source describes a fleet of over 1,500 vehicles. That is the customer
+      fleet described in a first-party sponsored feature, not a verified
+      installation count.
+
+  - id: ACH-004
+    title: J.J. Richards industry partnership
+    period: 2014
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    contribution_categories: [commercialisation, leadership]
+    outcome: >-
+      A partnership was formed to make the industrial vision platform available
+      to the wider waste-management industry.
+    evidence:
+      - source_id: SRC-015
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The partnership is described in a first-party sponsored feature; the
+      commercial terms and installation count are not public.
+
+  - id: ACH-005
+    title: topVIEW surround-vision feature
+    period: 2016-06-28
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    contribution_categories: [architecture, engineering, commercialisation]
+    outcome: >-
+      topVIEW stitched four camera streams into a perimeter view using HDR
+      sensors and fisheye lenses, with low-latency imagery presented on an
+      operator display.
+    evidence:
+      - source_id: SRC-016
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      This is a first-party release announcement. It establishes the announced
+      feature, not an independently measured latency or field-performance figure.
+
+  - id: ACH-006
+    title: SRXGlobal manufacturing agreement
+    period: 2016-08-02
+    organisation: Black Moth
+    contribution: Founder and CEO
+    contribution_categories: [commercialisation, leadership]
+    outcome: >-
+      Black Moth entered a strategic turnkey electronics manufacturing agreement
+      with SRXGlobal for atlasMX, smartMX-180 and tigerMX-5 products and new
+      product lines under development.
+    evidence:
+      - source_id: SRC-017
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The announcement establishes the agreement and the named product lines. It
+      does not establish production volumes, yield or supply-chain performance.
+
+  - id: ACH-007
+    title: Mining-industry architecture feature
+    period: 2018-11
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    contribution_categories: [architecture, commercialisation, leadership]
+    outcome: >-
+      A mining-industry company insight described the atlasMX camera, vision
+      server, operator display, field-trialling and multi-camera architecture.
+    evidence:
+      - source_id: SRC-015
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The feature is sponsored by Black Moth. It documents the architecture and
+      field-trialling narrative, not an independent audit or installation count.
+
+  - id: ACH-008
+    title: cometMX generation architecture
+    period: 2022-01
+    organisation: Black Moth
+    contribution: Founder and technology leadership
+    contribution_categories: [architecture, engineering, commercialisation]
+    outcome: >-
+      A mining-industry company insight described the cometMX-180 perception
+      camera, viewMT-101 display, tigerMX-5 server, topVIEW stitching and
+      AI-assisted object detection.
+    evidence:
+      - source_id: SRC-018
+        classification: self_reported
+    publication_status: approved
+    last_verified: 2026-12-05
+    limits: >-
+      The feature is sponsored by Black Moth. The product capabilities are
+      described at a public-marketing level, not independently measured.
+
+  - id: ACH-009
     title: Public evidence for resilient video transport
     period: 2026
     organisation: RustySockets / Patinas
     contribution: Founder and systems architecture
+    contribution_categories: [origination, architecture, engineering, leadership]
+    readme_text: >-
+      Designed and published claim-governed evidence for resilient edge-to-hub
+      video transport, including controlled impairment results, a real-camera
+      bench test and a retained failure record.
+    readme_link: https://rustysockets.io/patinas/claims/
+    readme_link_label: Patinas claim table
     outcome: >-
       Patinas publishes a claim-evidence table covering controlled network
       impairment results, a real CometMX-180A camera bench test and a documented
@@ -63,11 +188,17 @@ achievements:
       are not an availability guarantee, a customer deployment or a universal
       network claim.
 
-  - id: ACH-004
+  - id: ACH-010
     title: Governed organisational knowledge
     period: 2026
     organisation: Refactories
     contribution: Architecture and product direction
+    contribution_categories: [origination, architecture, leadership]
+    readme_text: >-
+      Architected a knowledge-graph platform for governed execution, provenance
+      and organisational integration.
+    readme_link: https://refactories.io
+    readme_link_label: Refactories platform
     outcome: >-
       Refactories publicly describes a knowledge-graph platform that connects
       records, policy, execution and provenance, with an authenticated
@@ -82,11 +213,12 @@ achievements:
       certified integration with Black Moth or RustySockets, a customer
       deployment count or a formal brand manual.
 
-  - id: ACH-005
+  - id: ACH-011
     title: Claim-governed engineering assurance
     period: 2026
     organisation: RustySockets / Patinas
     contribution: Engineering governance
+    contribution_categories: [governance, research]
     outcome: >-
       Every published Patinas figure is paired with a claim ID, a measurement
       condition and a stated limit. A failed acceptance result remains in the
@@ -101,47 +233,3 @@ achievements:
     limits: >-
       This is a documentation and assurance practice, not an external
       certification or accreditation.
-
-  - id: ACH-006
-    title: J.J. Richards & Sons partnership
-    period: 2014
-    organisation: Black Moth
-    contribution: Founder and technology leadership
-    outcome: Reported partnership with a municipal waste-fleet operator.
-    evidence: []
-    publication_status: draft
-    last_verified: null
-    blocker: Independent source not yet recovered; do not publish until verified.
-
-  - id: ACH-007
-    title: topVIEW surround-vision announcement
-    period: 2016-06
-    organisation: Black Moth
-    contribution: Founder and technology leadership
-    outcome: Reported surround-vision functionality announcement.
-    evidence: []
-    publication_status: draft
-    last_verified: null
-    blocker: Primary announcement source not yet recovered; do not publish until verified.
-
-  - id: ACH-008
-    title: SRXGlobal electronics manufacturing agreement
-    period: 2016-08
-    organisation: Black Moth
-    contribution: Founder and technology leadership
-    outcome: Reported strategic electronics manufacturing agreement.
-    evidence: []
-    publication_status: draft
-    last_verified: null
-    blocker: Primary announcement source not yet recovered; do not publish until verified.
-
-  - id: ACH-009
-    title: Mining-industry coverage of Black Moth architecture
-    period: 2018
-    organisation: Black Moth
-    contribution: Founder and technology leadership
-    outcome: Reported mining-industry coverage of the industrial vision architecture.
-    evidence: []
-    publication_status: draft
-    last_verified: null
-    blocker: Source not yet recovered; do not publish until verified.

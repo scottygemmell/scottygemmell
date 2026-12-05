@@ -69,7 +69,18 @@ h1 { max-width: 18ch; margin: 0 0 14px; font-size: clamp(2rem, 5vw, 3.8rem); lin
   align-items: start;
 }
 .atlas-figure { grid-area: figure; margin: 0; }
+.atlas-map { position: relative; }
 .atlas-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); }
+.atlas-hotspot {
+  position: absolute; border: 0; background: transparent; border-radius: 12px;
+  cursor: pointer; padding: 0;
+}
+.atlas-hotspot:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.atlas-hotspot:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.hotspot-bm { left: 5%; top: 13%; width: 90%; height: 23%; }
+.hotspot-rs { left: 5%; top: 40%; width: 90%; height: 23%; }
+.hotspot-rf { left: 5%; top: 68%; width: 90%; height: 23%; }
+.hotspot-personal { left: 0; top: 12%; width: 4.5%; height: 82%; border-radius: 0 8px 8px 0; }
 .atlas-figure figcaption { margin-top: 8px; color: var(--muted); font-size: .9rem; }
 .atlas-panel, .detail-panel {
   background: var(--panel); border: 1px solid var(--line);
