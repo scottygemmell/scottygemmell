@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720" role="img" aria-labelledby="title desc">
-  <title id="title">Engineering Systems Atlas</title>
+  <title id="title">EXPERIENCE, ENGINEERED.</title>
   <desc id="desc">Conceptual engineering systems atlas, not a deployed topology. Three independent planes represent physical intelligence, dependable infrastructure, and knowledge and governance. Black Moth perception is shown with an industrial machine, rugged cameras and operator awareness. RustySockets infrastructure is shown with edge compute, redundant paths, media segments and ordered events. Refactories knowledge and governance is shown with a semantic graph, coordinated agents and an authority gate. A graphite rail spans all three planes to represent the personal engineering scope. Relationships are conceptual capabilities, not claimed integrations.</desc>
   <defs>
     <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F7F4EE"/><stop offset="1" stop-color="#EDE7DC"/></linearGradient>
@@ -123,7 +123,7 @@
   <circle cx="18" cy="170" r="4" fill="#52606D"/>
   <circle cx="18" cy="374" r="4" fill="#52606D"/>
   <circle cx="18" cy="580" r="4" fill="#52606D"/>
-  <text x="45" y="46" class="small" font-weight="700" letter-spacing="1.7">ENGINEERING SYSTEMS ATLAS</text>
+  <text x="45" y="46" class="small" font-weight="700" letter-spacing="1.7">EXPERIENCE, ENGINEERED.</text>
   <path d="M47 62H755" stroke="#B9B0A2" stroke-width="1"/>
   <text x="45" y="696" class="small">Conceptual atlas · not a deployed topology</text>
 </svg>

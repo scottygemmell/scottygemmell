@@ -41,6 +41,12 @@ files:
 - docs/v7/acceptance.md
 - docs/v7/corrections.md
 - docs/v8/chronology.md
+- docs/v9/acceptance.md
+- docs/v9/renders/atlas-1440.png
+- docs/v9/renders/atlas-320.png
+- docs/v9/renders/atlas-390.png
+- docs/v9/renders/atlas-520.png
+- docs/v9/renders/atlas-768.png
 - portfolio/README.md
 - portfolio/engineering-assurance.md
 - portfolio/enterprise-intelligence.md
@@ -50,6 +56,7 @@ files:
 - portfolio/resilient-media.md
 - release-manifest.json
 - requirements.txt
+- scripts/browser_acceptance.py
 - scripts/build_assets.py
 - scripts/build_atlas.py
 - scripts/build_chronology.py

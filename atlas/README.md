@@ -1,4 +1,4 @@
-# Engineering Systems Atlas — web application
+# EXPERIENCE, ENGINEERED. — web application
 
 An accessible, dependency-free static atlas of the engineering capabilities and public evidence in this repository.
 
@@ -39,20 +39,24 @@ The site root is <https://scottygemmell.github.io/scottygemmell/>. A personal do
 
 ## Performance and accessibility status
 
-The initial application is approximately 24 KB of HTML, CSS and JavaScript, excluding the architecture SVG. No performance measurement has been claimed against the V6 targets. The static SVG and text fallback are available without JavaScript. Browser interaction, contrast and assistive-technology tests on the hosted application remain outstanding.
+The initial application is approximately 24 KB of HTML, CSS and JavaScript, excluding the architecture SVG. No performance measurement has been claimed against the V6 targets. The static SVG and text fallback are available without JavaScript. Chromium-rendered geometry, contrast and hotspot-alignment checks run in CI; independent assistive-technology testing remains outstanding.
 
 ## Interaction
 
-The compact atlas image exposes eleven component-level hotspots: the three
-Black Moth capabilities, the four RustySockets capabilities (including the
-`preserved evidence` marker), the three Refactories capabilities and the personal
-architectural rail. Selecting a component opens the same accessible detail panel
-as the capability list.
+Two maps share the same eleven component hotspots. Wide displays show the full
+desktop illustration; narrow displays show the vertical recomposition. Each
+hotspot is positioned over the actual engineering object in its map — the
+industrial machine, the vision computer and operator display, the data paths,
+media and event clusters, the knowledge graph, agent boxes, authority gate and
+the personal rail — rather than over the adjacent capability labels. Selecting a
+component opens the same accessible detail panel as the capability list.
 
 Hotspots are synchronised with the active view: components outside the selected
 mode are hidden and removed from the tab order, and the list, hotspot and detail
 selection stay consistent. Evidence identifiers link to the public source records
-where a URL is available.
+where a URL is available. `scripts/browser_acceptance.py` measures the rendered
+maps and the application in Chromium at 320, 390, 520, 768 and 1440 pixels and
+fails on text clipping, card overflow, low contrast or hotspot/text overlap.
 
 ## Scope
 

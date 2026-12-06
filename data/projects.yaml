@@ -51,7 +51,7 @@ projects:
     evidence: []
     disclosure: private_research
   - id: PRJ-006
-    name: Engineering Systems Atlas
+    name: Experience, Engineered.
     category: professional-architecture
     status: in_development
     public_url: atlas/

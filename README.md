@@ -12,14 +12,16 @@ My current engineering interests extend from dependable edge infrastructure to t
 
 [LinkedIn](https://au.linkedin.com/in/scottjgemmell) · Brisbane, Australia
 
-## Engineering Systems Atlas
+## EXPERIENCE, ENGINEERED.
 
 <picture>
+  <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/architecture/dark.svg">
+  <source media="(min-width: 900px)" srcset="assets/architecture/light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/compact-dark.svg">
-  <img src="assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
+  <img src="assets/architecture/compact-light.svg" alt="EXPERIENCE, ENGINEERED.: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
 </picture>
 
-A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) to inspect individual components, or read the [accessible description](assets/architecture/accessible-description.md).
+A conceptual map of the engineering territory, not a claim that the three ecosystems are one deployed platform. The full desktop illustration is shown on wide displays; a vertically recomposed version carries the same artwork on narrow displays. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) to inspect individual components, or read the [accessible description](assets/architecture/accessible-description.md).
 
 ## Selected achievements
 

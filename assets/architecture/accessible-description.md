@@ -1,4 +1,4 @@
-# Engineering Systems Atlas — accessible description
+# EXPERIENCE, ENGINEERED. — accessible description
 
 The atlas is a conceptual map of the engineering disciplines represented across Scott Gemmell's work. It is not a deployed system topology, a product render, or a claim that Black Moth, RustySockets and Refactories operate as one integrated platform.
 
