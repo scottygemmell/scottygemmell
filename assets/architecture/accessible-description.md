@@ -27,7 +27,7 @@ A graphite rail spans all three planes. It represents the personal engineering s
 - `light.svg` — light desktop variant.
 - `compact-dark.svg` — vertically recomposed dark asset for narrow viewports and mobile.
 - `compact-light.svg` — vertically recomposed light asset.
-- `mobile.svg` — mobile fallback using the compact dark composition.
+- `mobile.svg` — vertical mobile composition that reuses the desktop iconography unchanged.
 
 ## Colour semantics
 
