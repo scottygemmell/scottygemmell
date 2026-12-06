@@ -25,8 +25,8 @@ A graphite rail spans all three planes. It represents the personal engineering s
 - `desktop.svg` — dark desktop atlas.
 - `dark.svg` — dark desktop variant used by the profile.
 - `light.svg` — light desktop variant.
-- `compact-dark.svg` — vertically recomposed dark asset for narrow viewports and mobile.
-- `compact-light.svg` — vertically recomposed light asset.
+- `compact-dark.svg` — vertically recomposed dark asset that reuses the desktop iconography.
+- `compact-light.svg` — vertically recomposed light asset; the desktop iconography sits on an inset graphite plate for contrast.
 - `mobile.svg` — vertical mobile composition that reuses the desktop iconography unchanged.
 
 ## Colour semantics
