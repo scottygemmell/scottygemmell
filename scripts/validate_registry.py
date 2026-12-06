@@ -281,7 +281,7 @@ def validate_readme(registry: dict) -> None:
     readme = (ROOT / "README.md").read_text()
     assert len(re.findall(r"^# ", readme, re.M)) == 1
     for heading in (
-        "Engineering Systems Atlas", "Selected achievements", "Engineering history",
+        "EXPERIENCE, ENGINEERED.", "Selected achievements", "Engineering history",
         "Current engineering", "Selected demonstrations", "Research and writing", "Collaboration",
     ):
         assert f"## {heading}" in readme, f"missing section: {heading}"

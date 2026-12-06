@@ -47,18 +47,22 @@ def main() -> None:
     lines.append("")
     lines.append(f"[LinkedIn]({identity['links']['linkedin']}) · {identity['location']}")
     lines.append("")
-    lines.append("## Engineering Systems Atlas")
+    lines.append("## EXPERIENCE, ENGINEERED.")
     lines.append("")
     lines.append(
         '<picture>\n'
+        '  <source media="(min-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/architecture/dark.svg">\n'
+        '  <source media="(min-width: 900px)" srcset="assets/architecture/light.svg">\n'
         '  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/compact-dark.svg">\n'
-        '  <img src="assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">\n'
+        '  <img src="assets/architecture/compact-light.svg" alt="EXPERIENCE, ENGINEERED.: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">\n'
         '</picture>'
     )
     lines.append("")
     lines.append(
         "A conceptual map of the engineering territory, not a claim that the three "
-        "ecosystems are one deployed platform. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) "
+        "ecosystems are one deployed platform. The full desktop illustration is shown "
+        "on wide displays; a vertically recomposed version carries the same artwork on "
+        "narrow displays. [Open the interactive atlas](https://scottygemmell.github.io/scottygemmell/atlas/) "
         "to inspect individual components, or read the [accessible description](assets/architecture/accessible-description.md)."
     )
     lines.append("")

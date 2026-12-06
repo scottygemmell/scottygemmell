@@ -25,6 +25,7 @@ COMMANDS = [
     ("Atlas reproducibility", [sys.executable, "scripts/build_atlas.py", "--check"]),
     ("Registry and containment", [sys.executable, "scripts/validate_registry.py"]),
     ("Secret scan", [sys.executable, "scripts/check_secrets.py"]),
+    ("Rendered acceptance", [sys.executable, "scripts/browser_acceptance.py"]),
 ]
 
 
@@ -77,7 +78,7 @@ def main() -> None:
 
     manifest = {
         "manifest_version": 3,
-        "release": "v9-resilient-streaming-lab",
+        "release": "v9-presentation-correction",
         "baseline_commit": BASELINE,
         "content_commit": git("rev-parse", "HEAD"),
         "branch": git("rev-parse", "--abbrev-ref", "HEAD"),
@@ -99,7 +100,7 @@ def main() -> None:
             "Account biography, pins and LinkedIn require owner action",
             "Independent visual, accessibility and usability review pending",
             "Repository content licence not specified",
-            "Full browser rendering, contrast and assistive-technology tests pending",
+            "Assistive-technology testing pending",
         ],
         "files": files,
     }

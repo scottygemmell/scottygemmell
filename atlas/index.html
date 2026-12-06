@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Engineering Systems Atlas — Scott Gemmell</title>
-<meta name="description" content="An accessible engineering systems atlas spanning industrial perception, dependable infrastructure, organisational knowledge and governed autonomy. Conceptual, not a deployed topology.">
+<title>EXPERIENCE, ENGINEERED. — Scott Gemmell</title>
+<meta name="description" content="EXPERIENCE, ENGINEERED.: an accessible map of industrial perception, dependable infrastructure, organisational knowledge and governed autonomy. Conceptual, not a deployed topology.">
 <link rel="stylesheet" href="atlas.css">
 </head>
 <body>
 <a class="skip" href="#atlas-main">Skip to atlas</a>
 <header class="site-header">
-  <p class="eyebrow">Scott Gemmell · Engineering Systems Atlas</p>
-  <h1>Physical intelligence, dependable infrastructure, governed knowledge.</h1>
-  <p class="lede">A conceptual map of the engineering disciplines and public evidence behind the portfolio. It is not a deployed topology or a claim that the ecosystems are one integrated platform.</p>
+  <p class="eyebrow">Scott Gemmell · Experience, Engineered.</p>
+  <h1>EXPERIENCE, ENGINEERED.</h1>
+  <p class="lede">Physical intelligence, dependable infrastructure, governed knowledge. A conceptual map of the engineering disciplines and public evidence behind the portfolio. It is not a deployed topology or a claim that the ecosystems are one integrated platform.</p>
 </header>
 
 <main id="atlas-main">
@@ -24,22 +24,39 @@
 
   <div class="atlas-grid">
     <figure class="atlas-figure">
-      <div class="atlas-map">
+      <div class="atlas-map map-wide">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/dark.svg">
+          <img src="../assets/architecture/light.svg" alt="EXPERIENCE, ENGINEERED.: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
+        </picture>
+        <button class="atlas-hotspot" type="button" data-node="bm.perception" style="left:7.5%;top:66.67%;width:35%;height:22.22%" aria-label="Inspect industrial perception"></button>
+        <button class="atlas-hotspot" type="button" data-node="bm.operator" style="left:42.5%;top:69.44%;width:15%;height:9.72%" aria-label="Inspect operator awareness"></button>
+        <button class="atlas-hotspot" type="button" data-node="bm.embedded" style="left:42.5%;top:79.17%;width:15%;height:11.11%" aria-label="Inspect embedded vision computing"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.transport" style="left:13.75%;top:41.67%;width:23.75%;height:13.19%" aria-label="Inspect resilient video transport"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.media" style="left:37.5%;top:40.28%;width:16.25%;height:13.19%" aria-label="Inspect durable media"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.events" style="left:30%;top:55.56%;width:16.25%;height:9.72%" aria-label="Inspect ordered event infrastructure"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.assurance" style="left:11.25%;top:55.56%;width:18.125%;height:9.72%" aria-label="Inspect engineering assurance"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.knowledge" style="left:10%;top:15.28%;width:27.5%;height:16.67%" aria-label="Inspect semantic knowledge graph"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.agents" style="left:37.5%;top:9.72%;width:16.25%;height:12.5%" aria-label="Inspect agent coordination"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.governance" style="left:37.5%;top:22.22%;width:16.25%;height:9.72%" aria-label="Inspect authority and provenance"></button>
+        <button class="atlas-hotspot" type="button" data-node="personal.scope" style="left:0;top:12.78%;width:4%;height:80%" aria-label="Inspect the personal architectural scope"></button>
+      </div>
+      <div class="atlas-map map-narrow">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="../assets/architecture/compact-dark.svg">
-          <img src="../assets/architecture/compact-light.svg" alt="Engineering Systems Atlas: Black Moth physical intelligence, RustySockets dependable infrastructure, and Refactories knowledge and governance, connected by a personal architectural scope.">
+          <img src="../assets/architecture/compact-light.svg" alt="EXPERIENCE, ENGINEERED.: a vertically recomposed map using the same detailed industrial machine, infrastructure and knowledge-graph artwork as the desktop illustration.">
         </picture>
-        <button class="atlas-hotspot" type="button" data-node="bm.perception" style="left:44.6%;top:21.34%;width:50%;height:3.66%" aria-label="Inspect industrial perception"></button>
-        <button class="atlas-hotspot" type="button" data-node="bm.embedded" style="left:44.6%;top:25.24%;width:50%;height:3.66%" aria-label="Inspect embedded vision computing"></button>
-        <button class="atlas-hotspot" type="button" data-node="bm.operator" style="left:44.6%;top:29.15%;width:50%;height:3.66%" aria-label="Inspect operator awareness"></button>
-        <button class="atlas-hotspot" type="button" data-node="rs.transport" style="left:44.6%;top:49.39%;width:50%;height:3.66%" aria-label="Inspect resilient video transport"></button>
-        <button class="atlas-hotspot" type="button" data-node="rs.media" style="left:44.6%;top:53.29%;width:50%;height:3.66%" aria-label="Inspect durable media"></button>
-        <button class="atlas-hotspot" type="button" data-node="rs.events" style="left:44.6%;top:57.2%;width:50%;height:3.66%" aria-label="Inspect ordered event infrastructure"></button>
-        <button class="atlas-hotspot" type="button" data-node="rs.assurance" style="left:34%;top:64.6%;width:32%;height:4%" aria-label="Inspect engineering assurance"></button>
-        <button class="atlas-hotspot" type="button" data-node="rf.knowledge" style="left:44.6%;top:77.44%;width:50%;height:3.66%" aria-label="Inspect semantic knowledge graph"></button>
-        <button class="atlas-hotspot" type="button" data-node="rf.agents" style="left:44.6%;top:81.34%;width:50%;height:3.66%" aria-label="Inspect agent coordination"></button>
-        <button class="atlas-hotspot" type="button" data-node="rf.governance" style="left:44.6%;top:85.24%;width:50%;height:3.66%" aria-label="Inspect authority and provenance"></button>
-        <button class="atlas-hotspot" type="button" data-node="personal.scope" style="left:0;top:11.7%;width:3.5%;height:81.7%" aria-label="Inspect the personal architectural scope"></button>
+        <button class="atlas-hotspot" type="button" data-node="bm.perception" style="left:21.15%;top:15.08%;width:47.1%;height:12.7%" aria-label="Inspect industrial perception"></button>
+        <button class="atlas-hotspot" type="button" data-node="bm.operator" style="left:73.08%;top:17.46%;width:15.38%;height:4.76%" aria-label="Inspect operator awareness"></button>
+        <button class="atlas-hotspot" type="button" data-node="bm.embedded" style="left:72.31%;top:22.62%;width:16.15%;height:5.56%" aria-label="Inspect embedded vision computing"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.transport" style="left:25%;top:46.83%;width:38.46%;height:5.16%" aria-label="Inspect resilient video transport"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.media" style="left:63.46%;top:44.92%;width:20.19%;height:7.46%" aria-label="Inspect durable media"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.events" style="left:45.77%;top:53.57%;width:27.31%;height:4.76%" aria-label="Inspect ordered event infrastructure"></button>
+        <button class="atlas-hotspot" type="button" data-node="rs.assurance" style="left:17.31%;top:53.57%;width:27.88%;height:4.76%" aria-label="Inspect engineering assurance"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.knowledge" style="left:16.35%;top:77.78%;width:45.19%;height:10.32%" aria-label="Inspect semantic knowledge graph"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.agents" style="left:62.5%;top:75.4%;width:23.08%;height:7.14%" aria-label="Inspect agent coordination"></button>
+        <button class="atlas-hotspot" type="button" data-node="rf.governance" style="left:63.46%;top:82.54%;width:22.12%;height:5.56%" aria-label="Inspect authority and provenance"></button>
+        <button class="atlas-hotspot" type="button" data-node="personal.scope" style="left:0;top:8.57%;width:7.69%;height:87.78%" aria-label="Inspect the personal architectural scope"></button>
       </div>
       <figcaption>Select a component of the atlas or use the list. Conceptual atlas · solid objects are engineering capabilities, not deployed interfaces. <a href="../assets/architecture/desktop.svg">Open the full desktop atlas</a>.</figcaption>
     </figure>
