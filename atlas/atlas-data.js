@@ -439,6 +439,13 @@ window.ATLAS_DATA = {
       "provenance": "first_party",
       "evidence_type": "sponsored_industry_feature",
       "verification": "content_verified"
+    },
+    "SRC-019": {
+      "title": "Resilient Streaming Lab",
+      "url": "https://github.com/rustysockets/resilient-streaming-lab",
+      "provenance": "first_party",
+      "evidence_type": "repository",
+      "verification": "content_verified"
     }
   }
 };

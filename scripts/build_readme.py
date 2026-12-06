@@ -127,6 +127,10 @@ def main() -> None:
     lines.append(
         "- [Engineering assurance case study](portfolio/engineering-assurance.md) — see how a failed acceptance result remains part of the public record."
     )
+    lines.append(
+        "- [Resilient Streaming Lab](https://github.com/rustysockets/resilient-streaming-lab) — "
+        "run a seeded, dependency-free model of loss, reordering, bounded recovery and ordered event publication."
+    )
     lines.append("")
     lines.append("## Research and writing")
     lines.append("")

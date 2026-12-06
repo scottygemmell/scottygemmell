@@ -47,6 +47,7 @@ The industrial chronology runs from the 2012 J.J. Richards operational vision en
 - [Patinas public claim table](https://rustysockets.io/patinas/claims/) and [evidence summary](https://rustysockets.io/patinas/evidence/) — inspect the measurement conditions, claim IDs and stated limits.
 - [Refactories platform](https://refactories.io) — inspect the knowledge graph, governed execution and provenance model.
 - [Engineering assurance case study](portfolio/engineering-assurance.md) — see how a failed acceptance result remains part of the public record.
+- [Resilient Streaming Lab](https://github.com/rustysockets/resilient-streaming-lab) — run a seeded, dependency-free model of loss, reordering, bounded recovery and ordered event publication.
 
 ## Research and writing
 

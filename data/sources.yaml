@@ -279,3 +279,20 @@ sources:
       Black Moth-sponsored company insight from January 2022. Describes
       cometMX-180, viewMT-101, tigerMX-5, topVIEW stitching and AI-assisted
       object detection.
+  - id: SRC-019
+    title: Resilient Streaming Lab
+    url: https://github.com/rustysockets/resilient-streaming-lab
+    publisher: RustySockets
+    provenance: first_party
+    accessibility: public
+    evidence_type: repository
+    verification:
+      status: content_verified
+      verified_at: 2026-12-06
+    classification: publicly_demonstrated
+    checked: 2026-12-06
+    access: http_200
+    notes: >-
+      Public, dependency-free Rust laboratory that reproduces loss, reordering,
+      bounded recovery and ordered event logs from a seed. A synthetic model:
+      not the Patinas implementation and not a production claim.
