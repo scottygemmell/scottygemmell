@@ -77,7 +77,7 @@ def main() -> None:
 
     manifest = {
         "manifest_version": 3,
-        "release": "v7-demonstrated-authority",
+        "release": "v9-resilient-streaming-lab",
         "baseline_commit": BASELINE,
         "content_commit": git("rev-parse", "HEAD"),
         "branch": git("rev-parse", "--abbrev-ref", "HEAD"),

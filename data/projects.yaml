@@ -71,3 +71,13 @@ projects:
       intelligence and engineering assurance.
     evidence: []
     disclosure: public_in_repository
+  - id: PRJ-008
+    name: Resilient Streaming Lab
+    category: reproducible-demonstration
+    status: public_demonstration
+    public_url: https://github.com/rustysockets/resilient-streaming-lab
+    summary: >-
+      A dependency-free, seeded laboratory that makes packet loss, reordering,
+      bounded recovery and ordered event publication observable and reproducible.
+    evidence: [SRC-019]
+    disclosure: public_source
