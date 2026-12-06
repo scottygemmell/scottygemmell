@@ -446,6 +446,13 @@ window.ATLAS_DATA = {
       "provenance": "first_party",
       "evidence_type": "repository",
       "verification": "content_verified"
+    },
+    "SRC-020": {
+      "title": "Governed Autonomy Lab",
+      "url": "https://github.com/refactories-io/governed-autonomy-lab",
+      "provenance": "first_party",
+      "evidence_type": "repository",
+      "verification": "content_verified"
     }
   }
 };

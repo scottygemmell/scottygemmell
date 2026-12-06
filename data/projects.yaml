@@ -81,3 +81,13 @@ projects:
       bounded recovery and ordered event publication observable and reproducible.
     evidence: [SRC-019]
     disclosure: public_source
+  - id: PRJ-009
+    name: Governed Autonomy Lab
+    category: reproducible-demonstration
+    status: public_demonstration
+    public_url: https://github.com/refactories-io/governed-autonomy-lab
+    summary: >-
+      A dependency-free laboratory demonstrating bounded authority, deny-by-default
+      policy, expiring grants, prerequisite checkpoints and tamper-evident audit.
+    evidence: [SRC-020]
+    disclosure: public_source

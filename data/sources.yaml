@@ -296,3 +296,21 @@ sources:
       Public, dependency-free Rust laboratory that reproduces loss, reordering,
       bounded recovery and ordered event logs from a seed. A synthetic model:
       not the Patinas implementation and not a production claim.
+  - id: SRC-020
+    title: Governed Autonomy Lab
+    url: https://github.com/refactories-io/governed-autonomy-lab
+    publisher: Refactories
+    provenance: first_party
+    accessibility: public
+    evidence_type: repository
+    verification:
+      status: content_verified
+      verified_at: 2026-12-06
+    classification: publicly_demonstrated
+    checked: 2026-12-06
+    access: http_200
+    notes: >-
+      Public, dependency-free Rust laboratory demonstrating deny-by-default
+      policy, expiring grants, limits, prerequisite checkpoints and a
+      tamper-evident audit ledger. Synthetic model; not the Refactories
+      implementation.
