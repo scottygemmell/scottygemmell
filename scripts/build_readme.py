@@ -131,6 +131,10 @@ def main() -> None:
         "- [Resilient Streaming Lab](https://github.com/rustysockets/resilient-streaming-lab) — "
         "run a seeded, dependency-free model of loss, reordering, bounded recovery and ordered event publication."
     )
+    lines.append(
+        "- [Governed Autonomy Lab](https://github.com/refactories-io/governed-autonomy-lab) — "
+        "inspect deny-by-default authority, expiring grants, limits, checkpoints and a tamper-evident audit ledger."
+    )
     lines.append("")
     lines.append("## Research and writing")
     lines.append("")
