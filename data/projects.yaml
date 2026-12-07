@@ -91,3 +91,14 @@ projects:
       policy, expiring grants, prerequisite checkpoints and tamper-evident audit.
     evidence: [SRC-020]
     disclosure: public_source
+  - id: PRJ-010
+    name: Physical Intelligence Lab
+    category: reproducible-demonstration
+    status: public_demonstration
+    public_url: https://scottygemmell.github.io/physical-intelligence-lab/web/
+    summary: >-
+      A deterministic synthetic experience system: multi-camera observation,
+      persistent event memory, governed decisions, simulated actions and
+      observable consequences, with no generative model in the control loop.
+    evidence: [SRC-021]
+    disclosure: public_source
