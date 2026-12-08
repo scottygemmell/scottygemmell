@@ -314,20 +314,3 @@ sources:
       policy, expiring grants, limits, prerequisite checkpoints and a
       tamper-evident audit ledger. Synthetic model; not the Refactories
       implementation.
-  - id: SRC-021
-    title: Physical Intelligence Lab
-    url: https://github.com/scottygemmell/physical-intelligence-lab
-    publisher: Scott Gemmell
-    provenance: first_party
-    accessibility: public
-    evidence_type: repository
-    verification:
-      status: content_verified
-      verified_at: 2026-12-07
-    classification: publicly_demonstrated
-    checked: 2026-12-07
-    access: http_200
-    notes: >-
-      Public, deterministic synthetic demonstration of a perception, memory,
-      governed-action and consequence loop. Not a safety system; no generative
-      model in the control loop.

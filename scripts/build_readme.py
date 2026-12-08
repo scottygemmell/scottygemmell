@@ -139,10 +139,6 @@ def main() -> None:
         "- [Governed Autonomy Lab](https://github.com/refactories-io/governed-autonomy-lab) — "
         "inspect deny-by-default authority, expiring grants, limits, checkpoints and a tamper-evident audit ledger."
     )
-    lines.append(
-        "- [Physical Intelligence Lab](https://scottygemmell.github.io/physical-intelligence-lab/web/) — "
-        "run a deterministic synthetic perception, memory, governed-action and consequence loop."
-    )
     lines.append("")
     lines.append("## Research and writing")
     lines.append("")
