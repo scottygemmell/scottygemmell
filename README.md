@@ -2,9 +2,18 @@
 
 **Technology Founder · Systems Architect · Industrial Innovator**
 
-### From physical machines to intelligent enterprises.
+### Experience, Engineered.
 
-I develop intelligent systems across the physical and digital worlds, combining electronics, machine perception, distributed computing, organisational knowledge and accountable autonomy.
+**Intelligence is not merely a property of the information a system possesses, but of its ongoing relationship with the world in which it operates.**
+
+I engineer systems that connect physical perception, dependable infrastructure, organisational knowledge and governed autonomy.
+
+My work spans industrial machine vision, embedded electronics, distributed computing and the architecture of increasingly autonomous organisations.
+
+Generative intelligence expands what systems can imagine. Deterministic engineering establishes what they can dependably do.
+
+**Perceive. Preserve. Understand. Act. Adapt.**
+
 
 As founder of Black Moth, I helped build and commercialise Australian-designed industrial vision technology for demanding heavy-machinery environments.
 
@@ -51,7 +60,6 @@ The industrial chronology runs from the 2012 J.J. Richards operational vision en
 - [Engineering assurance case study](portfolio/engineering-assurance.md) — see how a failed acceptance result remains part of the public record.
 - [Resilient Streaming Lab](https://github.com/rustysockets/resilient-streaming-lab) — run a seeded, dependency-free model of loss, reordering, bounded recovery and ordered event publication.
 - [Governed Autonomy Lab](https://github.com/refactories-io/governed-autonomy-lab) — inspect deny-by-default authority, expiring grants, limits, checkpoints and a tamper-evident audit ledger.
-- [Physical Intelligence Lab](https://scottygemmell.github.io/physical-intelligence-lab/web/) — run a deterministic synthetic perception, memory, governed-action and consequence loop.
 
 ## Research and writing
 
@@ -69,4 +77,4 @@ Discuss a consequential engineering problem. I welcome conversations with founde
 
 **[Connect on LinkedIn](https://au.linkedin.com/in/scottjgemmell)**
 
-AI accelerates. Determinism sustains.
+AI accelerates. Determinism sustains. Experience grounds.

@@ -241,7 +241,7 @@ window.ATLAS_DATA = {
       "name": "Multidisciplinary systems architecture",
       "ecosystem": "Personal",
       "discipline": "Architecture",
-      "description": "The connective engineering scope across perception, infrastructure, knowledge, intelligence and governance, demonstrated publicly through the Experience, Engineered laboratories and a shared experience-event contract.",
+      "description": "The connective engineering scope across perception, infrastructure, knowledge, intelligence and governance.",
       "problem_solved": "Complex systems fail at the boundaries between disciplines.",
       "maturity": "Professional scope",
       "evidence_ids": [
@@ -450,13 +450,6 @@ window.ATLAS_DATA = {
     "SRC-020": {
       "title": "Governed Autonomy Lab",
       "url": "https://github.com/refactories-io/governed-autonomy-lab",
-      "provenance": "first_party",
-      "evidence_type": "repository",
-      "verification": "content_verified"
-    },
-    "SRC-021": {
-      "title": "Physical Intelligence Lab",
-      "url": "https://github.com/scottygemmell/physical-intelligence-lab",
       "provenance": "first_party",
       "evidence_type": "repository",
       "verification": "content_verified"
